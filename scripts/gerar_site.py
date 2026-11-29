@@ -1236,6 +1236,20 @@ ATALHOS = [("Últimos 13 meses", "13 meses"), ("Preço médio", "Preço"), ("Par
 PREF_ATALHOS = ("/produto/", "/ncm/", "/municipio/", "/pais/", "/estado/", "/porto/")
 
 
+SEM_CITAR = ("/sobre/", "/contato/", "/privacidade/", "/sugestoes/", "/planilhas/", "/embed/")
+
+
+def citar_html(B, caminho, titulo) -> str:
+    """Caixa "Como citar": texto pronto com o link da página, para quem usa os números levar o link junto."""
+    if caminho.startswith(SEM_CITAR) or caminho.startswith("/embed"):
+        return ""
+    nome = titulo[:-len(" | Comex em Números")] if titulo.endswith(" | Comex em Números") else titulo
+    texto = f"Fonte: Comex Stat (Secex/MDIC), via Comex em Números. {nome}. Dados até {mes_nome(B.ref)}. {BASE}{caminho}"
+    return (f'<div class="card citar"><h2>Como citar</h2><p class="small">Usou algum número desta página? Copie a fonte com o link:</p>'
+            f'<p class="citar-txt" id="citar-txt">{esc(texto)}</p>'
+            f'<button type="button" class="btn" id="copy-citar">Copiar fonte</button> <span class="small" id="copy-citar-msg" aria-live="polite"></span></div>')
+
+
 def pagina(B, caminho, titulo, descricao, corpo, ativo="", jsonld=None, migalhas=None, imagem=None, continuar=None) -> str:
     url = BASE + caminho
     corpo = com_atalhos(corpo, caminho, PREF_ATALHOS, ATALHOS)
@@ -1294,6 +1308,7 @@ def pagina(B, caminho, titulo, descricao, corpo, ativo="", jsonld=None, migalhas
 <main>
 {bc}
 {corpo}
+{citar_html(B, caminho, titulo)}
 {continue_html(B, caminho, continuar)}
 </main>
 <footer><div>
@@ -2820,7 +2835,13 @@ def pg_sobre(B) -> str:
 <div class="two"><div class="card"><h2>Neste mês</h2><table><tbody>
 <tr><td>Produtos exportados (SH4)</td><td class="r">{nf(np_, 0)}</td></tr><tr><td>Produtos importados (SH4)</td><td class="r">{nf(ni, 0)}</td></tr>
 <tr><td>Países parceiros</td><td class="r">{nf(len(B.pais), 0)}</td></tr><tr><td>Estados</td><td class="r">{len(B.uf)}</td></tr></tbody></table></div>
-<div class="card"><h2>Fonte e método</h2><ul class="plain"><li>Fonte: API do Comex Stat, Secex/MDIC. Valores em US$ FOB.</li><li>Atualização automática no início de cada mês, quando o MDIC publica o mês anterior.</li><li>Variações sempre contra o mesmo mês do ano anterior.</li><li>Produtos na classificação SH4 (posição do Sistema Harmonizado). Os nomes curtos são nossos; o nome oficial aparece em cada página.</li><li>Estado: UF de origem do produto exportado e de destino do importado.</li><li>Porto: unidade da Receita Federal onde a carga foi despachada (porto, aeroporto ou posto de fronteira). Nem sempre é o local físico de embarque. Só ganham página os locais com pelo menos US$ 10 milhões de movimento nos últimos 12 meses.</li><li>Produto e país: página para cada combinação com pelo menos US$ 10 milhões em 12 meses, na exportação ou na importação. Mês a mês a partir de outubro de 2025 (a janela cresce a cada atualização) e totais anuais desde 2015.</li><li>Município: domicílio fiscal da empresa que exportou ou importou (não necessariamente onde a mercadoria foi produzida). Página para os municípios com pelo menos US$ 10 milhões em 12 meses.</li><li>Toda página com série tem o botão "Baixar dados (CSV)", com separador ponto e vírgula, que abre direto no Excel.</li></ul></div></div>"""
+<div class="card"><h2>Fonte e método</h2><ul class="plain"><li>Fonte: API do Comex Stat, Secex/MDIC. Valores em US$ FOB.</li><li>Atualização automática no início de cada mês, quando o MDIC publica o mês anterior.</li><li>Variações sempre contra o mesmo mês do ano anterior.</li><li>Produtos na classificação SH4 (posição do Sistema Harmonizado). Os nomes curtos são nossos; o nome oficial aparece em cada página.</li><li>Estado: UF de origem do produto exportado e de destino do importado.</li><li>Porto: unidade da Receita Federal onde a carga foi despachada (porto, aeroporto ou posto de fronteira). Nem sempre é o local físico de embarque. Só ganham página os locais com pelo menos US$ 10 milhões de movimento nos últimos 12 meses.</li><li>Produto e país: página para cada combinação com pelo menos US$ 10 milhões em 12 meses, na exportação ou na importação. Mês a mês a partir de outubro de 2025 (a janela cresce a cada atualização) e totais anuais desde 2015.</li><li>Município: domicílio fiscal da empresa que exportou ou importou (não necessariamente onde a mercadoria foi produzida). Página para os municípios com pelo menos US$ 10 milhões em 12 meses.</li><li>Toda página com série tem o botão "Baixar dados (CSV)", com separador ponto e vírgula, que abre direto no Excel.</li></ul></div></div>
+<div class="card"><h2>Citado por</h2><p class="small">Veículos e empresas que já usaram os números do Comex em Números:</p><ul class="plain">
+<li><strong>UkrAgroConsult</strong> (Ucrânia), consultoria de mercado agrícola</li>
+<li><strong>Syntex America</strong>, comércio exterior de polímeros</li>
+<li><strong>Economic News Brasil</strong>, exportação de aeronaves para os EUA</li>
+<li><strong>Visão Agro</strong>, exportação de açúcar</li>
+</ul><p class="small">Para citar, cada página traz a fonte pronta para copiar, com o link.</p></div>"""
     return pagina(B, "/sobre/", "Como funciona | Comex em Números",
                   "Como o Comex em Números transforma os dados oficiais do Comex Stat (Secex/MDIC) em páginas por produto, país, estado e porto.",
                   c, "/sobre/", migalhas=[(None, "Como funciona")])
