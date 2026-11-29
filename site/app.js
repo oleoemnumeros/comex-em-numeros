@@ -53,4 +53,10 @@
     var code=document.getElementById("embed-code").textContent,msg=document.getElementById("copy-msg");
     try{navigator.clipboard.writeText(code).then(function(){msg.textContent="Código copiado.";},function(){msg.textContent="Selecione o código e copie manualmente.";});}catch(e){msg.textContent="Selecione o código e copie manualmente.";}
   });}
+  // Copiar fonte ("Como citar")
+  var cc=document.getElementById("copy-citar");
+  if(cc){cc.addEventListener("click",function(){
+    var t=document.getElementById("citar-txt").textContent,msg=document.getElementById("copy-citar-msg");
+    try{navigator.clipboard.writeText(t).then(function(){msg.textContent="Fonte copiada.";},function(){msg.textContent="Selecione o texto e copie manualmente.";});}catch(e){msg.textContent="Selecione o texto e copie manualmente.";}
+  });}
 })();

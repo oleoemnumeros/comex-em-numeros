@@ -214,3 +214,4 @@ footer .familia p a{color:var(--ink);text-decoration:underline;text-underline-of
 .atalhos span{flex:0 0 auto;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;opacity:.7;align-self:center}
 .atalhos a{flex:0 0 auto;padding:7px 12px;border:1px solid rgba(128,128,128,.4);border-radius:999px;background:var(--card,#fff);font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}
 h2[id],section[id]{scroll-margin-top:96px}
+.citar-txt{font-size:.85rem;background:var(--chip);padding:10px;border-radius:6px;margin:8px 0;user-select:all;overflow-wrap:anywhere}
