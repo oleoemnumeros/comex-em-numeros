@@ -2068,39 +2068,6 @@ def mun_destaques(B, nome, pe, max_pos=10, n=2):
     return out[:n]
 
 
-def us_extenso(v: float) -> str:
-    t = re.sub(r" bi$", " bilhões", us(v))
-    t = re.sub(r" mi$", " milhões", t)
-    return re.sub(r"^US\$ 1(,0+)? (milhões|bilhões)$", lambda m: "US$ 1 " + {"milhões": "milhão", "bilhões": "bilhão"}[m.group(2)], t)
-
-
-def card_social_mun(B, r, E, E0, E12, ce, pe, destaques) -> str:
-    """Dados para a imagem de redes sociais (1080x1350), desenhada no navegador por app.js."""
-    if not E:
-        return ""
-    p = pct(E, E0)
-    var = (f"{'+' if p >= 0 else '−'}{nf(abs(p), 0 if abs(p) >= 10 else 1)}% sobre {mes_curto(B.ant)}" if p is not None else "")
-    dados = {
-        "cidade": r["rotulo"], "mes": cap(mes_nome(B.ref)), "valor": us_extenso(E), "var": var, "sobe": bool(p is None or p >= 0),
-        "doze": f"{us_extenso(E12)} em 12 meses" if E12 else "",
-        "destaques": [(f"Município do Brasil que mais exportou {minusc(corta(n, 34))}" if pos == 1 else
-                       f"{pos}º município do Brasil que mais exportou {minusc(corta(n, 34))}") for _, n, pos in destaques],
-        "paises": [[corta(x["nome"], 24), us(x["fob"])] for x in ce[:4]],
-        "produtos": [[corta(minusc(x["nome"]), 26), us(x["fob"])] for x in pe[:3]],
-        "url": (BASE + r["url"]).replace("https://", ""),
-        "arquivo": f"exportacoes-{slug(r['nome'])}-{B.ref}.png",
-    }
-    js = json.dumps(dados, ensure_ascii=False).replace("</", "<\\/")
-    return (f'<div class="card" id="imagem-redes"><h2>Imagem para redes sociais</h2>'
-            f'<p class="small">Uma imagem pronta para o Instagram (1080×1350) com as exportações {esc(de_cidade(r))} em {mes_nome(B.ref)}, '
-            f'o total de 12 meses, os principais destinos e produtos, a fonte e o link desta página.</p>'
-            f'<script type="application/json" id="card-mun-dados">{js}</script>'
-            f'<canvas id="card-mun" width="1080" height="1350" class="card-mun" aria-label="Prévia da imagem"></canvas>'
-            f'<p><button type="button" class="btn" id="card-mun-baixar">Baixar imagem</button> '
-            f'<button type="button" class="btn sec" id="card-mun-enviar" hidden>Compartilhar</button> '
-            f'<span class="small" id="card-mun-msg" aria-live="polite"></span></p></div>')
-
-
 def pg_municipio(B, r) -> str:
     nome = r["nome"]
     e, i = r.get("export") or {}, r.get("import") or {}
@@ -2142,7 +2109,6 @@ def pg_municipio(B, r) -> str:
         lk = [f'<a href="{B.url_prod(c)}#municipios">{esc(minusc(n))}</a>' for c, n, _ in destaques]
         frase += f" No mês, foi o {destaques[0][2]}º município do Brasil que mais exportou {lk[0]}"
         frase += (f" e o {destaques[1][2]}º em {lk[1]}." if len(destaques) > 1 else ".")
-    card_social = card_social_mun(B, r, E, E0, sum(sev[-12:]), ce, pe, destaques)
     blocos = []
     if pe or ce:
         blocos.append(par_cards(
@@ -2168,7 +2134,6 @@ def pg_municipio(B, r) -> str:
 <div class="tiles">{tiles}</div>
 {bloco_13(B, sev, siv, E0, E, I0, I)}
 {"".join(blocos)}
-{card_social}
 {serie_html}
 {mais}
 {viz}"""
