@@ -563,11 +563,25 @@ class Base:
                     self.mun_pais.setdefault((nome, fl), {}).setdefault(pais, [0, 0])[0 if per == ref else 1] = fob
         for nome in list(self.mun_serie["export"]) + list(self.mun_serie["import"]):
             self._mun_reg(nome)
+        # produto -> municípios que mais exportam/importam no mês (todos os municípios, com ou sem página)
+        self.mun_por_prod = {}
+        for (nome, fl), prods in self.mun_prod.items():
+            r = self._mun_reg(nome)
+            if r["uf"] not in UF_SIGLA:
+                continue
+            for cod, (a, b) in prods.items():
+                if a > 0:
+                    self.mun_por_prod.setdefault((cod, fl), []).append({"codigo": nome, "nome": r["rotulo"], "fob": a, "fob_ant": b, "url": r["url"]})
+        for lst in self.mun_por_prod.values():
+            lst.sort(key=lambda x: -x["fob"])
         # página para quem movimentou ≥ US$ 10 mi em 12 meses
         for nome, r in list(self.mun.items()):
             t12 = max(sum(self.mun_serie[fl].get(nome, [0])[-12:]) for fl in ("export", "import"))
             if t12 < 1e7 or r["uf"] not in UF_SIGLA:
                 r["url"] = ""
+        for lst in self.mun_por_prod.values():
+            for x in lst:
+                x["url"] = self.mun[x["codigo"]]["url"]
 
     def _mun_reg(self, nome):
         if nome not in self.mun:
@@ -1664,14 +1678,22 @@ def pg_produto(B, p: dict) -> str:
             f'<div class="card"><h2>Estados que mais exportam</h2>{tabela(B, ufe[:10], "estado", E)}</div>' if ufe else ""))
     pse = [r for r in B.cruz("produto_porto", "export", filtro_cod=cod) if not nao_declarado(r["nome"])]
     psi = [r for r in B.cruz("produto_porto", "import", filtro_cod=cod) if not nao_declarado(r["nome"])]
-    if E and pse:
-        secoes.append(f'<div class="card"><h2>Por onde sai</h2><p class="small">Portos, aeroportos e fronteiras por onde {esc(minusc(nome))} foi exportado em {mes_nome(B.ref)}.</p>{tabela(B, pse[:8], "porto", E)}</div>')
+    mune = B.mun_por_prod.get((cod, "export"), []) if B.mun else []
+    muni = B.mun_por_prod.get((cod, "import"), []) if B.mun else []
+    card_mune = (f'<div class="card" id="municipios"><h2>Municípios que mais exportam</h2><p class="small">Pelo domicílio fiscal da empresa exportadora, em {mes_nome(B.ref)}.</p>{tabela(B, mune[:10], "municipio", E)}</div>' if E and mune else "")
+    card_muni = (f'<div class="card" id="municipios-importacao"><h2>Municípios que mais importam</h2><p class="small">Pelo domicílio fiscal da empresa importadora, em {mes_nome(B.ref)}.</p>{tabela(B, muni[:10], "municipio", I)}</div>' if I and muni else "")
+    if E and (pse or card_mune):
+        secoes.append(par_cards(
+            f'<div class="card"><h2>Por onde sai</h2><p class="small">Portos, aeroportos e fronteiras por onde {esc(minusc(nome))} foi exportado em {mes_nome(B.ref)}.</p>{tabela(B, pse[:8], "porto", E)}</div>' if pse else "",
+            card_mune))
     if I:
         secoes.append(par_cards(
             f'<div class="card"><h2>De onde vem</h2><p class="small">Países de onde o Brasil mais importou em {mes_nome(B.ref)}.</p>{tabela(B, orig[:25], "pais", I, urlf=lambda r: B.url_par(cod, r["nome"]))}</div>' if orig else "",
             f'<div class="card"><h2>Estados que mais importam</h2>{tabela(B, ufi[:10], "estado", I)}</div>' if ufi else ""))
-    if I and psi:
-        secoes.append(f'<div class="card"><h2>Por onde entra</h2><p class="small">Portos, aeroportos e fronteiras por onde {esc(minusc(nome))} foi importado em {mes_nome(B.ref)}.</p>{tabela(B, psi[:8], "porto", I)}</div>')
+    if I and (psi or card_muni):
+        secoes.append(par_cards(
+            f'<div class="card"><h2>Por onde entra</h2><p class="small">Portos, aeroportos e fronteiras por onde {esc(minusc(nome))} foi importado em {mes_nome(B.ref)}.</p>{tabela(B, psi[:8], "porto", I)}</div>' if psi else "",
+            card_muni))
     oficial = f'<p class="oficial">Nome oficial (SH4 {esc(cod)}): {esc(p["nome"])}</p>' if p["nome"] != nome else ""
     sev, sek = B.serie_de("produtos", "export", cod)  # noqa: F841
     siv, sik = B.serie_de("produtos", "import", cod)
@@ -2034,6 +2056,50 @@ def par_cards(a, b):
     return f'<div class="cols">{"".join(cards)}</div>' if len(cards) == 2 else cards[0]
 
 
+def mun_destaques(B, nome, pe, max_pos=10, n=2):
+    """Produtos em que o município está entre os maiores exportadores do Brasil no mês: [(sh4, nome curto, posição)]."""
+    out = []
+    for row in pe[:8]:
+        lst = B.mun_por_prod.get((row["codigo"], "export"), [])
+        pos = next((k for k, x in enumerate(lst, 1) if x["codigo"] == nome), None)
+        if pos and pos <= max_pos and len(lst) >= 3:
+            out.append((row["codigo"], row["nome"], pos))
+    out.sort(key=lambda x: x[2])
+    return out[:n]
+
+
+def us_extenso(v: float) -> str:
+    t = us(v)
+    return t.replace(" bi", " bilhões").replace(" mi", " milhões").replace("US$ 1,0 milhões", "US$ 1 milhão")
+
+
+def card_social_mun(B, r, E, E0, E12, ce, pe, destaques) -> str:
+    """Dados para a imagem de redes sociais (1080x1350), desenhada no navegador por app.js."""
+    if not E:
+        return ""
+    p = pct(E, E0)
+    var = (f"{'+' if p >= 0 else '−'}{nf(abs(p), 0 if abs(p) >= 10 else 1)}% sobre {mes_curto(B.ant)}" if p is not None else "")
+    dados = {
+        "cidade": r["rotulo"], "mes": cap(mes_nome(B.ref)), "valor": us_extenso(E), "var": var, "sobe": bool(p is None or p >= 0),
+        "doze": f"{us_extenso(E12)} em 12 meses" if E12 else "",
+        "destaques": [(f"Município do Brasil que mais exportou {minusc(corta(n, 34))}" if pos == 1 else
+                       f"{pos}º município do Brasil que mais exportou {minusc(corta(n, 34))}") for _, n, pos in destaques],
+        "paises": [[corta(x["nome"], 24), us(x["fob"])] for x in ce[:4]],
+        "produtos": [[corta(minusc(x["nome"]), 26), us(x["fob"])] for x in pe[:3]],
+        "url": (BASE + r["url"]).replace("https://", ""),
+        "arquivo": f"exportacoes-{slug(r['nome'])}-{B.ref}.png",
+    }
+    js = json.dumps(dados, ensure_ascii=False).replace("</", "<\\/")
+    return (f'<div class="card" id="imagem-redes"><h2>Imagem para redes sociais</h2>'
+            f'<p class="small">Uma imagem pronta para o Instagram (1080×1350) com as exportações {esc(de_cidade(r))} em {mes_nome(B.ref)}, '
+            f'o total de 12 meses, os principais destinos e produtos, a fonte e o link desta página.</p>'
+            f'<script type="application/json" id="card-mun-dados">{js}</script>'
+            f'<canvas id="card-mun" width="1080" height="1350" class="card-mun" aria-label="Prévia da imagem"></canvas>'
+            f'<p><button type="button" class="btn" id="card-mun-baixar">Baixar imagem</button> '
+            f'<button type="button" class="btn sec" id="card-mun-enviar" hidden>Compartilhar</button> '
+            f'<span class="small" id="card-mun-msg" aria-live="polite"></span></p></div>')
+
+
 def pg_municipio(B, r) -> str:
     nome = r["nome"]
     e, i = r.get("export") or {}, r.get("import") or {}
@@ -2070,6 +2136,12 @@ def pg_municipio(B, r) -> str:
         out = [{"codigo": "", "nome": pa, "fob": a, "fob_ant": b} for pa, (a, b) in d.items() if a > 0 and not nao_declarado(pa)]
         return sorted(out, key=lambda x: -x["fob"])
     pe, pi, ce, ci = linhas_prod("export"), linhas_prod("import"), linhas_pais("export"), linhas_pais("import")
+    destaques = mun_destaques(B, nome, pe)
+    if destaques:
+        lk = [f'<a href="{B.url_prod(c)}#municipios">{esc(minusc(n))}</a>' for c, n, _ in destaques]
+        frase += f" No mês, foi o {destaques[0][2]}º município do Brasil que mais exportou {lk[0]}"
+        frase += (f" e o {destaques[1][2]}º em {lk[1]}." if len(destaques) > 1 else ".")
+    card_social = card_social_mun(B, r, E, E0, sum(sev[-12:]), ce, pe, destaques)
     blocos = []
     if pe or ce:
         blocos.append(par_cards(
@@ -2095,6 +2167,7 @@ def pg_municipio(B, r) -> str:
 <div class="tiles">{tiles}</div>
 {bloco_13(B, sev, siv, E0, E, I0, I)}
 {"".join(blocos)}
+{card_social}
 {serie_html}
 {mais}
 {viz}"""
