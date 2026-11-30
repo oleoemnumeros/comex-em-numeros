@@ -2069,8 +2069,9 @@ def mun_destaques(B, nome, pe, max_pos=10, n=2):
 
 
 def us_extenso(v: float) -> str:
-    t = us(v)
-    return t.replace(" bi", " bilhões").replace(" mi", " milhões").replace("US$ 1,0 milhões", "US$ 1 milhão")
+    t = re.sub(r" bi$", " bilhões", us(v))
+    t = re.sub(r" mi$", " milhões", t)
+    return re.sub(r"^US\$ 1(,0+)? (milhões|bilhões)$", lambda m: "US$ 1 " + {"milhões": "milhão", "bilhões": "bilhão"}[m.group(2)], t)
 
 
 def card_social_mun(B, r, E, E0, E12, ce, pe, destaques) -> str:
