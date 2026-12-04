@@ -5,6 +5,9 @@ on:
   # do dia 1 ao 12 e só baixa quando aparece um mês novo.
   schedule:
     - cron: "17 12 * * *"
+    # Segunda rodada à tarde (16h17 em Brasília), nos dias úteis de 1 a 12: o MDIC
+    # divulga o mês às 15h, e assim o site sai no mesmo dia, sem esperar a manhã seguinte.
+    - cron: "17 19 1-12 * 1-5"
   # Botão "Run workflow" na aba Actions
   workflow_dispatch:
     inputs:
