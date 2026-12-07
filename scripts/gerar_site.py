@@ -2936,6 +2936,49 @@ def redirect(destino: str) -> str:
 RENOMEADOS = {"/porto/campos-dos-goytacazes-rj/": "/porto/porto-do-acu-rj/"}
 
 
+# Todo endereço que já esteve no sitemap fica em data/urls_publicadas.txt. Se um deles deixa de ter página (produto, país
+# ou NCM sem comércio no período, município abaixo do corte...), vira redirecionamento para a página equivalente mais
+# próxima em vez de 404 no Google.
+ARQ_PUBLICADAS = RAIZ / "data" / "urls_publicadas.txt"
+
+
+def existe_pag(u: str) -> bool:
+    return bool(u) and (SAIDA / u.strip("/") / "index.html").exists()
+
+
+def equivalente(B, u: str) -> str:
+    p = u.strip("/").split("/")
+    sigla = lambda x: x.rsplit("-", 1)[-1].upper() if "-" in x else ""
+    estado = lambda x: (B.uf.get(slug(UF_SIGLA[sigla(x)])) or {}).get("url", "") if sigla(x) in UF_SIGLA else ""
+    cands = []
+    if p[0] == "produto" and len(p) > 1:
+        cands = [B.url_prod(p[1][:4])] + ([f"/pais/{p[2]}/"] if len(p) > 2 else []) + ["/produtos/"]
+    elif p[0] == "ncm" and len(p) > 1:
+        cands = [B.url_prod(p[1][:4]), "/ncm/"]
+    elif p[0] == "municipio" and len(p) > 1:
+        cands = [estado(p[1]), "/municipios/"]
+    elif p[0] == "porto" and len(p) > 1:
+        cands = [estado(p[1]), "/portos/"]
+    elif p[0] == "pais":
+        cands = ["/paises/"]
+    elif p[0] == "estado":
+        cands = ["/estados/"]
+    return next((c for c in cands if c != u and existe_pag(c)), "/")
+
+
+def redireciona_sumidos(B, urls: list) -> None:
+    pub = set(ARQ_PUBLICADAS.read_text(encoding="utf-8").split()) if ARQ_PUBLICADAS.exists() else set()
+    n = 0
+    for u in sorted(pub):
+        if u.endswith("/") and not existe_pag(u):
+            escreve(u, redirect(equivalente(B, u)))
+            n += 1
+    novo = pub | set(urls)
+    if novo != pub:
+        ARQ_PUBLICADAS.write_text("\n".join(sorted(novo)) + "\n", encoding="utf-8")
+    print(f"Endereços que saíram do site e agora redirecionam: {n}")
+
+
 # ---------------------------------------------------------------- saída
 def escreve(caminho: str, conteudo: str, urls=None):
     destino = SAIDA / caminho.strip("/") / "index.html" if caminho.endswith("/") else SAIDA / caminho.lstrip("/")
@@ -3033,6 +3076,8 @@ def main() -> None:
             # eles; todo item da lista precisa de página, mesmo que o mês atual esteja zerado (ex.: Porto Murtinho).
             if B.tem_serie or (it.get("export") or {}).get("fob") or (it.get("import") or {}).get("fob"):
                 escreve(it["url"], pg_lugar(B, "porto", it), urls)
+
+    redireciona_sumidos(B, urls)
 
     B.arq_urls.write_text(json.dumps(dict(sorted(B.urls.items())), ensure_ascii=False, indent=0), encoding="utf-8")
     (SAIDA / "assets" / "busca.json").write_text(json.dumps(busca, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
