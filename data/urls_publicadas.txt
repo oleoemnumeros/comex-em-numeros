@@ -9656,6 +9656,15 @@
 /produto/9706-antiguidades-com-mais-de-100-anos/
 /produtos/
 /resumo/
+/resumo/2026-01/
+/resumo/2026-02/
+/resumo/2026-03/
+/resumo/2026-04/
+/resumo/2026-05/
+/resumo/2026-06/
+/resumo/2026-07/
+/resumo/2026-08/
+/resumo/2026-09/
 /resumo/2026-10/
 /resumo/2026-11/
 /sobre/

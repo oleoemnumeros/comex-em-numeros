@@ -2711,10 +2711,33 @@ def pgs_resumos(B, urls) -> list[dict]:
               "image": img or BASE + "/assets/og.png", "mainEntityOfPage": BASE + cam}
         escreve(cam, pagina(B, cam, f"{sn['titulo']} | Comex em Números", sn["descricao"], corpo, "/resumo/", ld,
                             migalhas=[("/resumo/", "Resumos mensais"), (None, mes_nome(sn["mes"]))], imagem=img), urls)
-    itens = "".join(f'<li><a href="/resumo/{x["mes"]}/">{cap(mes_nome(x["mes"]))}</a>: {esc(x["titulo"])}</li>' for x in snaps)
     corpo = (f'<div class="card"><span class="eyebrow">Resumos mensais</span><h1>A balança comercial mês a mês</h1>'
              f'<p class="lede">Todo mês, quando o MDIC publica os dados, sai aqui um resumo com o que subiu, o que caiu e os principais destinos. '
-             f'Também dá para seguir pelo <a href="/feed.xml">feed RSS</a>.</p><ul class="plain">{itens}</ul></div>')
+             f'Também dá para seguir pelo <a href="/feed.xml">feed RSS</a>.</p></div>')
+    if snaps:
+        frase = lambda x: x["descricao"].split(". O que")[0].replace(f"Resumo da balança comercial de {mes_nome(x['mes'])}: ", "").rstrip(".") + "."
+        u = snaps[0]
+        img = (f'<a href="/resumo/{u["mes"]}/"><img src="/resumo/{u["mes"]}/card.png" alt="Exportações, importações e saldo de {esc(mes_nome(u["mes"]))}" '
+               f'loading="lazy" style="width:100%;height:auto;border-radius:10px;margin-top:8px"></a>') if (RESUMOS / f'{u["mes"]}.png').exists() else ""
+        corpo += (f'<div class="card"><span class="eyebrow">Mais recente · {esc(mes_nome(u["mes"]))}</span>'
+                  f'<h2><a href="/resumo/{u["mes"]}/">{esc(u["titulo"])}</a></h2><p>{esc(cap(frase(u)))}</p>{img}'
+                  f'<p><a href="/resumo/{u["mes"]}/">Ler o resumo completo →</a></p></div>')
+        anos = {}
+        for x in snaps[1:]:
+            anos.setdefault(x["mes"][:4], []).append(x)
+        linhas = "".join(
+            f'<tr><td><a href="/resumo/{x["mes"]}/">{MES_CURTO[int(x["mes"][5:]) - 1]}/{x["mes"][2:4]}</a></td><td class="r">{nf(B.tot("export", x["mes"]) / 1e9, 2)}</td>'
+            f'<td class="r">{nf(B.tot("import", x["mes"]) / 1e9, 2)}</td><td class="r">{nf((B.tot("export", x["mes"]) - B.tot("import", x["mes"])) / 1e9, 2)}</td></tr>'
+            for x in snaps)
+        corpo += (f'<div class="card"><h2>Mês a mês</h2><p class="small">US$ bilhões (FOB), com os números revisados mais recentes do MDIC; cada resumo guarda os números do dia em que saiu, por isso pode haver pequena diferença.</p><div class="scroll"><table>'
+                  f'<thead><tr><th>Mês</th><th class="r">Exportações</th><th class="r">Importações</th><th class="r">Saldo</th></tr></thead>'
+                  f'<tbody>{linhas}</tbody></table></div></div>')
+        for ano, xs in anos.items():
+            itens = "".join(f'<li><a href="/resumo/{x["mes"]}/"><b>{cap(mes_nome(x["mes"]))}</b>: {esc(x["titulo"])}</a>'
+                            f'<br><span class="small">{esc(frase(x))}</span></li>' for x in xs)
+            corpo += f'<div class="card"><h2>Resumos de {ano}</h2><ul class="plain lista-resumos">{itens}</ul></div>'
+    corpo += ('<div class="card"><p class="small">Os resumos de janeiro a setembro de 2026 foram gerados depois, em dezembro de 2026, '
+              'com os mesmos dados oficiais das <a href="/planilhas/">planilhas mensais</a> e o mesmo método dos resumos publicados no mês.</p></div>')
     escreve("/resumo/", pagina(B, "/resumo/", "Resumos mensais da balança comercial | Comex em Números",
                                "Resumo mensal da balança comercial brasileira: exportações, importações, saldo, maiores altas e quedas.",
                                corpo, "/resumo/", migalhas=[(None, "Resumos mensais")]), urls)
