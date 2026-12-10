@@ -2907,6 +2907,8 @@ def pg_sobre(B) -> str:
 <li><a href="https://visaoagro.com.br/exportacoes-brasileiras-de-acucar-recuam-27-e-receita-cai-para-us-857-bilhoes-em-2026/" rel="noopener">Visão Agro</a>, exportações de açúcar em 2026</li>
 <li><a href="https://acreagora.com/2026/11/24/carne-bovina-congelada-responde-por-651-das-exportacoes-do-acre-em-outubro/" rel="noopener">Acre Agora</a>, carne bovina nas exportações do Acre</li>
 <li><a href="https://maisagro.syngenta.com.br/mercado-e-safra/exportacoes-de-mossoro-somam-us-263-milhoes-em-outubro-com-lideranca-das-frutas/" rel="noopener">MaisAgro</a> (Syngenta), exportações de Mossoró e as frutas</li>
+<li><a href="https://agron.com.br/milho-brasileiro-mexico-exportacoes/" rel="noopener">Agron</a>, exportações de milho do Brasil para o México</li>
+<li><a href="https://www.investfrutal.com.br/economia.html" rel="noopener">Invest Frutal</a>, indicadores econômicos de Frutal</li>
 </ul><p class="small">Para citar, cada página traz a fonte pronta para copiar, com o link.</p></div>"""
     return pagina(B, "/sobre/", "Como funciona | Comex em Números",
                   "Como o Comex em Números transforma os dados oficiais do Comex Stat (Secex/MDIC) em páginas por produto, país, estado e porto.",
