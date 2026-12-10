@@ -1,5 +1,2190 @@
 {
- "consultas": [],
+ "consultas": [
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2015-01",
+    "2015-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2015",
+     "monthNumber": "06",
+     "metricFOB": "18746127441",
+     "metricKG": "59123132953"
+    },
+    {
+     "year": "2015",
+     "monthNumber": "07",
+     "metricFOB": "18334876601",
+     "metricKG": "61334541816"
+    },
+    {
+     "year": "2015",
+     "monthNumber": "03",
+     "metricFOB": "16748831110",
+     "metricKG": "52096165841"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2016-01",
+    "2016-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2016",
+     "monthNumber": "08",
+     "metricFOB": "16863031142",
+     "metricKG": "58627265778"
+    },
+    {
+     "year": "2016",
+     "monthNumber": "06",
+     "metricFOB": "16602945756",
+     "metricKG": "54353856383"
+    },
+    {
+     "year": "2016",
+     "monthNumber": "05",
+     "metricFOB": "16596334743",
+     "metricKG": "59838990190"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2017-01",
+    "2017-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2017",
+     "monthNumber": "03",
+     "metricFOB": "19854737707",
+     "metricKG": "62107649300"
+    },
+    {
+     "year": "2017",
+     "monthNumber": "05",
+     "metricFOB": "19726040175",
+     "metricKG": "63906831504"
+    },
+    {
+     "year": "2017",
+     "monthNumber": "06",
+     "metricFOB": "19535151809",
+     "metricKG": "64068630530"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2018-01",
+    "2018-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2018",
+     "monthNumber": "10",
+     "metricFOB": "21671364889",
+     "metricKG": "66350372472"
+    },
+    {
+     "year": "2018",
+     "monthNumber": "07",
+     "metricFOB": "21055288607",
+     "metricKG": "67807780415"
+    },
+    {
+     "year": "2018",
+     "monthNumber": "03",
+     "metricFOB": "20228663646",
+     "metricKG": "56673255483"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2019-01",
+    "2019-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2019",
+     "monthNumber": "05",
+     "metricFOB": "20500498556",
+     "metricKG": "58998018716"
+    },
+    {
+     "year": "2019",
+     "monthNumber": "07",
+     "metricFOB": "19920683762",
+     "metricKG": "64749805265"
+    },
+    {
+     "year": "2019",
+     "monthNumber": "08",
+     "metricFOB": "19565551588",
+     "metricKG": "63256116255"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2020-01",
+    "2020-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2020",
+     "monthNumber": "07",
+     "metricFOB": "19416007176",
+     "metricKG": "71482917960"
+    },
+    {
+     "year": "2020",
+     "monthNumber": "12",
+     "metricFOB": "18451708927",
+     "metricKG": "59060879256"
+    },
+    {
+     "year": "2020",
+     "monthNumber": "03",
+     "metricFOB": "18312350349",
+     "metricKG": "53436544555"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2021-01",
+    "2021-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2021",
+     "monthNumber": "06",
+     "metricFOB": "28257895138",
+     "metricKG": "67695860040"
+    },
+    {
+     "year": "2021",
+     "monthNumber": "08",
+     "metricFOB": "27216375900",
+     "metricKG": "66041443527"
+    },
+    {
+     "year": "2021",
+     "monthNumber": "05",
+     "metricFOB": "26200662606",
+     "metricKG": "61415668511"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2022-01",
+    "2022-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2022",
+     "monthNumber": "06",
+     "metricFOB": "32742194543",
+     "metricKG": "64311278752"
+    },
+    {
+     "year": "2022",
+     "monthNumber": "08",
+     "metricFOB": "30786908834",
+     "metricKG": "92198087959"
+    },
+    {
+     "year": "2022",
+     "monthNumber": "07",
+     "metricFOB": "29844324640",
+     "metricKG": "63821784534"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2023-01",
+    "2023-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2023",
+     "monthNumber": "03",
+     "metricFOB": "32822911866",
+     "metricKG": "68600056223"
+    },
+    {
+     "year": "2023",
+     "monthNumber": "05",
+     "metricFOB": "32666140787",
+     "metricKG": "75295574509"
+    },
+    {
+     "year": "2023",
+     "monthNumber": "08",
+     "metricFOB": "31101089774",
+     "metricKG": "79742258398"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2024-01",
+    "2024-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2024",
+     "monthNumber": "07",
+     "metricFOB": "30841394890",
+     "metricKG": "78899001110"
+    },
+    {
+     "year": "2024",
+     "monthNumber": "04",
+     "metricFOB": "30327524963",
+     "metricKG": "69169625053"
+    },
+    {
+     "year": "2024",
+     "monthNumber": "05",
+     "metricFOB": "30190264650",
+     "metricKG": "70483611654"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2025-01",
+    "2025-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2025",
+     "monthNumber": "07",
+     "metricFOB": "32128634276",
+     "metricKG": "81820666079"
+    },
+    {
+     "year": "2025",
+     "monthNumber": "10",
+     "metricFOB": "31508863381",
+     "metricKG": "80689691197"
+    },
+    {
+     "year": "2025",
+     "monthNumber": "12",
+     "metricFOB": "30710215227",
+     "metricKG": "77150503445"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2026-01",
+    "2026-11"
+   ],
+   "detalhes": [],
+   "n_linhas": 11,
+   "exemplo": [
+    {
+     "year": "2026",
+     "monthNumber": "10",
+     "metricFOB": "37696326673",
+     "metricKG": "82366430713"
+    },
+    {
+     "year": "2026",
+     "monthNumber": "06",
+     "metricFOB": "35479775388",
+     "metricKG": "82859672733"
+    },
+    {
+     "year": "2026",
+     "monthNumber": "11",
+     "metricFOB": "35035848145",
+     "metricKG": "74765360579"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2015-01",
+    "2015-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2015",
+     "monthNumber": "01",
+     "metricFOB": "17000888866",
+     "metricKG": "12664998934"
+    },
+    {
+     "year": "2015",
+     "monthNumber": "03",
+     "metricFOB": "16660194460",
+     "metricKG": "13365634087"
+    },
+    {
+     "year": "2015",
+     "monthNumber": "07",
+     "metricFOB": "16286388117",
+     "metricKG": "13385774497"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2016-01",
+    "2016-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2016",
+     "monthNumber": "08",
+     "metricFOB": "13000671538",
+     "metricKG": "12812609963"
+    },
+    {
+     "year": "2016",
+     "monthNumber": "06",
+     "metricFOB": "12923892615",
+     "metricKG": "12041648413"
+    },
+    {
+     "year": "2016",
+     "monthNumber": "09",
+     "metricFOB": "12141043357",
+     "metricKG": "12899762154"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2017-01",
+    "2017-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2017",
+     "monthNumber": "08",
+     "metricFOB": "14789290641",
+     "metricKG": "13258081523"
+    },
+    {
+     "year": "2017",
+     "monthNumber": "10",
+     "metricFOB": "14598898881",
+     "metricKG": "11862917777"
+    },
+    {
+     "year": "2017",
+     "monthNumber": "09",
+     "metricFOB": "14242528368",
+     "metricKG": "12403342249"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2018-01",
+    "2018-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2018",
+     "monthNumber": "08",
+     "metricFOB": "19768276314",
+     "metricKG": "15683308626"
+    },
+    {
+     "year": "2018",
+     "monthNumber": "07",
+     "metricFOB": "17759842765",
+     "metricKG": "13339030378"
+    },
+    {
+     "year": "2018",
+     "monthNumber": "10",
+     "metricFOB": "16921935159",
+     "metricKG": "13692685548"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2019-01",
+    "2019-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2019",
+     "monthNumber": "07",
+     "metricFOB": "18032908964",
+     "metricKG": "15220775592"
+    },
+    {
+     "year": "2019",
+     "monthNumber": "08",
+     "metricFOB": "17603930758",
+     "metricKG": "13933759377"
+    },
+    {
+     "year": "2019",
+     "monthNumber": "01",
+     "metricFOB": "17453376542",
+     "metricKG": "12993726456"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2020-01",
+    "2020-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2020",
+     "monthNumber": "01",
+     "metricFOB": "17190165488",
+     "metricKG": "12206525099"
+    },
+    {
+     "year": "2020",
+     "monthNumber": "12",
+     "metricFOB": "15748589294",
+     "metricKG": "12736846905"
+    },
+    {
+     "year": "2020",
+     "monthNumber": "11",
+     "metricFOB": "14856582072",
+     "metricKG": "13818142424"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2021-01",
+    "2021-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2021",
+     "monthNumber": "11",
+     "metricFOB": "21611840519",
+     "metricKG": "16710687536"
+    },
+    {
+     "year": "2021",
+     "monthNumber": "10",
+     "metricFOB": "20538918428",
+     "metricKG": "16101983772"
+    },
+    {
+     "year": "2021",
+     "monthNumber": "12",
+     "metricFOB": "20419466049",
+     "metricKG": "13694107080"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2022-01",
+    "2022-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2022",
+     "monthNumber": "08",
+     "metricFOB": "26680226835",
+     "metricKG": "15482883703"
+    },
+    {
+     "year": "2022",
+     "monthNumber": "09",
+     "metricFOB": "24892711361",
+     "metricKG": "14890498962"
+    },
+    {
+     "year": "2022",
+     "monthNumber": "05",
+     "metricFOB": "24685194348",
+     "metricKG": "16018374427"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2023-01",
+    "2023-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2023",
+     "monthNumber": "03",
+     "metricFOB": "22071631023",
+     "metricKG": "14277808043"
+    },
+    {
+     "year": "2023",
+     "monthNumber": "05",
+     "metricFOB": "21688303202",
+     "metricKG": "15461491701"
+    },
+    {
+     "year": "2023",
+     "monthNumber": "08",
+     "metricFOB": "21468484469",
+     "metricKG": "15078065196"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2024-01",
+    "2024-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2024",
+     "monthNumber": "10",
+     "metricFOB": "25209647872",
+     "metricKG": "18626111446"
+    },
+    {
+     "year": "2024",
+     "monthNumber": "08",
+     "metricFOB": "24219210009",
+     "metricKG": "17627190679"
+    },
+    {
+     "year": "2024",
+     "monthNumber": "09",
+     "metricFOB": "23391814867",
+     "metricKG": "17357163569"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2025-01",
+    "2025-12"
+   ],
+   "detalhes": [],
+   "n_linhas": 12,
+   "exemplo": [
+    {
+     "year": "2025",
+     "monthNumber": "09",
+     "metricFOB": "27345568599",
+     "metricKG": "17057560731"
+    },
+    {
+     "year": "2025",
+     "monthNumber": "07",
+     "metricFOB": "25131360879",
+     "metricKG": "17140340187"
+    },
+    {
+     "year": "2025",
+     "monthNumber": "10",
+     "metricFOB": "24823891174",
+     "metricKG": "17463010828"
+    }
+   ]
+  },
+  {
+   "rotulo": "mensal",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2026-01",
+    "2026-11"
+   ],
+   "detalhes": [],
+   "n_linhas": 11,
+   "exemplo": [
+    {
+     "year": "2026",
+     "monthNumber": "10",
+     "metricFOB": "28560987046",
+     "metricKG": "16326272034"
+    },
+    {
+     "year": "2026",
+     "monthNumber": "11",
+     "metricFOB": "27372113542",
+     "metricKG": "14616691633"
+    },
+    {
+     "year": "2026",
+     "monthNumber": "07",
+     "metricFOB": "27172572020",
+     "metricKG": "16654826309"
+    }
+   ]
+  },
+  {
+   "rotulo": "produtos",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "heading"
+   ],
+   "n_linhas": 1118,
+   "exemplo": [
+    {
+     "year": "2026",
+     "headingCode": "2709",
+     "heading": "Óleos brutos de petróleo ou de minerais betuminosos",
+     "metricFOB": "7884325505",
+     "metricKG": "11350058202"
+    },
+    {
+     "year": "2026",
+     "headingCode": "1201",
+     "heading": "Soja, mesmo triturada",
+     "metricFOB": "1898534537",
+     "metricKG": "3867140610"
+    },
+    {
+     "year": "2026",
+     "headingCode": "2601",
+     "heading": "Minérios de ferro e seus concentrados, incluídas as pirites de ferro ustuladas (cinzas de pirites)",
+     "metricFOB": "1753253172",
+     "metricKG": "33257498412"
+    }
+   ]
+  },
+  {
+   "rotulo": "produtos",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "heading"
+   ],
+   "n_linhas": 1128,
+   "exemplo": [
+    {
+     "year": "2025",
+     "headingCode": "2709",
+     "heading": "Óleos brutos de petróleo ou de minerais betuminosos",
+     "metricFOB": "3475523722",
+     "metricKG": "8401836626"
+    },
+    {
+     "year": "2025",
+     "headingCode": "2601",
+     "heading": "Minérios de ferro e seus concentrados, incluídas as pirites de ferro ustuladas (cinzas de pirites)",
+     "metricFOB": "2555364593",
+     "metricKG": "34312919541"
+    },
+    {
+     "year": "2025",
+     "headingCode": "1201",
+     "heading": "Soja, mesmo triturada",
+     "metricFOB": "1827825953",
+     "metricKG": "4197177118"
+    }
+   ]
+  },
+  {
+   "rotulo": "produtos",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "heading"
+   ],
+   "n_linhas": 1145,
+   "exemplo": [
+    {
+     "year": "2026",
+     "headingCode": "8905",
+     "heading": "Barcos-faróis, barcos-bombas, dragas, guindastes flutuantes e outras embarcações em que a navegação é acessória da função principal; docas flutuantes; plataformas de perfuração ou de exploração, flutuantes ou submersíveis",
+     "metricFOB": "2959060693",
+     "metricKG": "115386418"
+    },
+    {
+     "year": "2026",
+     "headingCode": "2710",
+     "heading": "Óleos de petróleo ou de minerais betuminosos, exceto óleos brutos; preparações não especificadas nem compreendidas noutras posições, contendo, em peso, 70 % ou mais de óleos de petróleo ou de minerais betuminosos, os quais devem constituir o seu elemento",
+     "metricFOB": "2425162089",
+     "metricKG": "2011682945"
+    },
+    {
+     "year": "2026",
+     "headingCode": "8703",
+     "heading": "Automóveis de passageiros e outros veículos automóveis principalmente concebidos para o transporte de pessoas (exceto os da posição 8702), incluídos os veículos de uso misto (station wagons) e os automóveis de corrida",
+     "metricFOB": "928649988",
+     "metricKG": "87615975"
+    }
+   ]
+  },
+  {
+   "rotulo": "produtos",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "heading"
+   ],
+   "n_linhas": 1136,
+   "exemplo": [
+    {
+     "year": "2025",
+     "headingCode": "2710",
+     "heading": "Óleos de petróleo ou de minerais betuminosos, exceto óleos brutos; preparações não especificadas nem compreendidas noutras posições, contendo, em peso, 70 % ou mais de óleos de petróleo ou de minerais betuminosos, os quais devem constituir o seu elemento",
+     "metricFOB": "1453201349",
+     "metricKG": "2077582468"
+    },
+    {
+     "year": "2025",
+     "headingCode": "8411",
+     "heading": "Turborreactores, turbopropulsores e outras turbinas a gás",
+     "metricFOB": "1053714353",
+     "metricKG": "332012"
+    },
+    {
+     "year": "2025",
+     "headingCode": "8703",
+     "heading": "Automóveis de passageiros e outros veículos automóveis principalmente concebidos para o transporte de pessoas (exceto os da posição 8702), incluídos os veículos de uso misto (station wagons) e os automóveis de corrida",
+     "metricFOB": "785162406",
+     "metricKG": "66068932"
+    }
+   ]
+  },
+  {
+   "rotulo": "paises",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "country"
+   ],
+   "n_linhas": 213,
+   "exemplo": [
+    {
+     "year": "2026",
+     "country": "China",
+     "metricFOB": "8952757414",
+     "metricKG": "34666684504"
+    },
+    {
+     "year": "2026",
+     "country": "Estados Unidos",
+     "metricFOB": "3770489233",
+     "metricKG": "2993817506"
+    },
+    {
+     "year": "2026",
+     "country": "Países Baixos (Holanda)",
+     "metricFOB": "1268059508",
+     "metricKG": "2697775462"
+    }
+   ]
+  },
+  {
+   "rotulo": "paises",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "country"
+   ],
+   "n_linhas": 218,
+   "exemplo": [
+    {
+     "year": "2025",
+     "country": "China",
+     "metricFOB": "8163292700",
+     "metricKG": "35856164376"
+    },
+    {
+     "year": "2025",
+     "country": "Estados Unidos",
+     "metricFOB": "2591789857",
+     "metricKG": "2380531909"
+    },
+    {
+     "year": "2025",
+     "country": "Argentina",
+     "metricFOB": "1214674176",
+     "metricKG": "577172358"
+    }
+   ]
+  },
+  {
+   "rotulo": "paises",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "country"
+   ],
+   "n_linhas": 182,
+   "exemplo": [
+    {
+     "year": "2026",
+     "country": "China",
+     "metricFOB": "6848283818",
+     "metricKG": "2831446797"
+    },
+    {
+     "year": "2026",
+     "country": "Estados Unidos",
+     "metricFOB": "4122416371",
+     "metricKG": "3047482645"
+    },
+    {
+     "year": "2026",
+     "country": "Singapura",
+     "metricFOB": "3032857086",
+     "metricKG": "136666356"
+    }
+   ]
+  },
+  {
+   "rotulo": "paises",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "country"
+   ],
+   "n_linhas": 185,
+   "exemplo": [
+    {
+     "year": "2025",
+     "country": "China",
+     "metricFOB": "5693442381",
+     "metricKG": "2714956627"
+    },
+    {
+     "year": "2025",
+     "country": "Estados Unidos",
+     "metricFOB": "3757903000",
+     "metricKG": "2900841692"
+    },
+    {
+     "year": "2025",
+     "country": "Alemanha",
+     "metricFOB": "1179960972",
+     "metricKG": "144683731"
+    }
+   ]
+  },
+  {
+   "rotulo": "estados",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "state"
+   ],
+   "n_linhas": 28,
+   "exemplo": [
+    {
+     "year": "2026",
+     "state": "Rio de Janeiro",
+     "metricFOB": "6797726566",
+     "metricKG": "11703886244"
+    },
+    {
+     "year": "2026",
+     "state": "São Paulo",
+     "metricFOB": "6574174770",
+     "metricKG": "4807495930"
+    },
+    {
+     "year": "2026",
+     "state": "Não Declarada",
+     "metricFOB": "3746916560",
+     "metricKG": "7983891175"
+    }
+   ]
+  },
+  {
+   "rotulo": "estados",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "state"
+   ],
+   "n_linhas": 28,
+   "exemplo": [
+    {
+     "year": "2025",
+     "state": "São Paulo",
+     "metricFOB": "5997506005",
+     "metricKG": "4887666166"
+    },
+    {
+     "year": "2025",
+     "state": "Rio de Janeiro",
+     "metricFOB": "4116299452",
+     "metricKG": "9481899354"
+    },
+    {
+     "year": "2025",
+     "state": "Minas Gerais",
+     "metricFOB": "4069580918",
+     "metricKG": "16727343986"
+    }
+   ]
+  },
+  {
+   "rotulo": "estados",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "state"
+   ],
+   "n_linhas": 28,
+   "exemplo": [
+    {
+     "year": "2026",
+     "state": "São Paulo",
+     "metricFOB": "7714399978",
+     "metricKG": "2279357667"
+    },
+    {
+     "year": "2026",
+     "state": "Rio de Janeiro",
+     "metricFOB": "4755735607",
+     "metricKG": "1212018871"
+    },
+    {
+     "year": "2026",
+     "state": "Santa Catarina",
+     "metricFOB": "3149498764",
+     "metricKG": "1422509665"
+    }
+   ]
+  },
+  {
+   "rotulo": "estados",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "state"
+   ],
+   "n_linhas": 28,
+   "exemplo": [
+    {
+     "year": "2025",
+     "state": "São Paulo",
+     "metricFOB": "7158843044",
+     "metricKG": "2298506697"
+    },
+    {
+     "year": "2025",
+     "state": "Santa Catarina",
+     "metricFOB": "2759421128",
+     "metricKG": "1336697719"
+    },
+    {
+     "year": "2025",
+     "state": "Rio de Janeiro",
+     "metricFOB": "2464518928",
+     "metricKG": "1236350863"
+    }
+   ]
+  },
+  {
+   "rotulo": "setores",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "ISICSection"
+   ],
+   "n_linhas": 4,
+   "exemplo": [
+    {
+     "coIsicSection": "C",
+     "year": "2026",
+     "ISICSection": "Indústria de Transformação",
+     "metricFOB": "18111211400",
+     "metricKG": "15830065405"
+    },
+    {
+     "coIsicSection": "B",
+     "year": "2026",
+     "ISICSection": "Indústria Extrativa",
+     "metricFOB": "10055150589",
+     "metricKG": "45472213965"
+    },
+    {
+     "coIsicSection": "A",
+     "year": "2026",
+     "ISICSection": "Agropecuária",
+     "metricFOB": "6683272417",
+     "metricKG": "13251095485"
+    }
+   ]
+  },
+  {
+   "rotulo": "setores",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "ISICSection"
+   ],
+   "n_linhas": 4,
+   "exemplo": [
+    {
+     "coIsicSection": "C",
+     "year": "2025",
+     "ISICSection": "Indústria de Transformação",
+     "metricFOB": "15928098778",
+     "metricKG": "13784230327"
+    },
+    {
+     "coIsicSection": "B",
+     "year": "2025",
+     "ISICSection": "Indústria Extrativa",
+     "metricFOB": "6448508144",
+     "metricKG": "43661874669"
+    },
+    {
+     "coIsicSection": "A",
+     "year": "2025",
+     "ISICSection": "Agropecuária",
+     "metricFOB": "5610997580",
+     "metricKG": "10442529090"
+    }
+   ]
+  },
+  {
+   "rotulo": "setores",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "ISICSection"
+   ],
+   "n_linhas": 4,
+   "exemplo": [
+    {
+     "coIsicSection": "C",
+     "year": "2026",
+     "ISICSection": "Indústria de Transformação",
+     "metricFOB": "25317270758",
+     "metricKG": "10350844570"
+    },
+    {
+     "coIsicSection": "B",
+     "year": "2026",
+     "ISICSection": "Indústria Extrativa",
+     "metricFOB": "1366034335",
+     "metricKG": "3043358183"
+    },
+    {
+     "coIsicSection": "A",
+     "year": "2026",
+     "ISICSection": "Agropecuária",
+     "metricFOB": "539071656",
+     "metricKG": "1191657869"
+    }
+   ]
+  },
+  {
+   "rotulo": "setores",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "ISICSection"
+   ],
+   "n_linhas": 4,
+   "exemplo": [
+    {
+     "coIsicSection": "C",
+     "year": "2025",
+     "ISICSection": "Indústria de Transformação",
+     "metricFOB": "20900984478",
+     "metricKG": "10224135880"
+    },
+    {
+     "coIsicSection": "B",
+     "year": "2025",
+     "ISICSection": "Indústria Extrativa",
+     "metricFOB": "953806958",
+     "metricKG": "3297419857"
+    },
+    {
+     "coIsicSection": "A",
+     "year": "2025",
+     "ISICSection": "Agropecuária",
+     "metricFOB": "398753457",
+     "metricKG": "888532390"
+    }
+   ]
+  },
+  {
+   "rotulo": "categorias",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "BECLevel1"
+   ],
+   "n_linhas": 5,
+   "exemplo": [
+    {
+     "year": "2026",
+     "coBECLevel1": "2",
+     "BECLevel1": "BENS INTERMEDIÁRIOS (BI)",
+     "metricFOB": "18953548237",
+     "metricKG": "59613863793"
+    },
+    {
+     "year": "2026",
+     "coBECLevel1": "4",
+     "BECLevel1": "COMBUSTÍVEIS E LUBRIFICANTES",
+     "metricFOB": "9434771932",
+     "metricKG": "13184184170"
+    },
+    {
+     "year": "2026",
+     "coBECLevel1": "3",
+     "BECLevel1": "BENS DE CONSUMO (BC)",
+     "metricFOB": "4761681180",
+     "metricKG": "1848579692"
+    }
+   ]
+  },
+  {
+   "rotulo": "categorias",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "BECLevel1"
+   ],
+   "n_linhas": 5,
+   "exemplo": [
+    {
+     "year": "2025",
+     "coBECLevel1": "2",
+     "BECLevel1": "BENS INTERMEDIÁRIOS (BI)",
+     "metricFOB": "17092526273",
+     "metricKG": "56229201827"
+    },
+    {
+     "year": "2025",
+     "coBECLevel1": "3",
+     "BECLevel1": "BENS DE CONSUMO (BC)",
+     "metricFOB": "4730636948",
+     "metricKG": "1893184095"
+    },
+    {
+     "year": "2025",
+     "coBECLevel1": "4",
+     "BECLevel1": "COMBUSTÍVEIS E LUBRIFICANTES",
+     "metricFOB": "4221187254",
+     "metricKG": "9887720995"
+    }
+   ]
+  },
+  {
+   "rotulo": "categorias",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "BECLevel1"
+   ],
+   "n_linhas": 5,
+   "exemplo": [
+    {
+     "year": "2026",
+     "coBECLevel1": "2",
+     "BECLevel1": "BENS INTERMEDIÁRIOS (BI)",
+     "metricFOB": "12858884366",
+     "metricKG": "8883210450"
+    },
+    {
+     "year": "2026",
+     "coBECLevel1": "1",
+     "BECLevel1": "BENS DE CAPITAL (BK)",
+     "metricFOB": "6609107978",
+     "metricKG": "380006676"
+    },
+    {
+     "year": "2026",
+     "coBECLevel1": "3",
+     "BECLevel1": "BENS DE CONSUMO (BC)",
+     "metricFOB": "4218298041",
+     "metricKG": "698197731"
+    }
+   ]
+  },
+  {
+   "rotulo": "categorias",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "BECLevel1"
+   ],
+   "n_linhas": 5,
+   "exemplo": [
+    {
+     "year": "2025",
+     "coBECLevel1": "2",
+     "BECLevel1": "BENS INTERMEDIÁRIOS (BI)",
+     "metricFOB": "12645250465",
+     "metricKG": "8382444637"
+    },
+    {
+     "year": "2025",
+     "coBECLevel1": "3",
+     "BECLevel1": "BENS DE CONSUMO (BC)",
+     "metricFOB": "3814489451",
+     "metricKG": "519103205"
+    },
+    {
+     "year": "2025",
+     "coBECLevel1": "1",
+     "BECLevel1": "BENS DE CAPITAL (BK)",
+     "metricFOB": "3536710136",
+     "metricKG": "241226492"
+    }
+   ]
+  },
+  {
+   "rotulo": "portos",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "urf"
+   ],
+   "n_linhas": 75,
+   "exemplo": [
+    {
+     "year": "2026",
+     "urf": "0817800 - PORTO DE SANTOS",
+     "metricFOB": "10034824686",
+     "metricKG": "11767965623"
+    },
+    {
+     "year": "2026",
+     "urf": "0717800 - PORTO DE ITAGUAI",
+     "metricFOB": "3076553809",
+     "metricKG": "11869167176"
+    },
+    {
+     "year": "2026",
+     "urf": "0917800 - PORTO DE PARANAGUA",
+     "metricFOB": "2787038924",
+     "metricKG": "3641676702"
+    }
+   ]
+  },
+  {
+   "rotulo": "portos",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "urf"
+   ],
+   "n_linhas": 76,
+   "exemplo": [
+    {
+     "year": "2025",
+     "urf": "0817800 - PORTO DE SANTOS",
+     "metricFOB": "9112711611",
+     "metricKG": "11055054562"
+    },
+    {
+     "year": "2025",
+     "urf": "0917800 - PORTO DE PARANAGUA",
+     "metricFOB": "2213721085",
+     "metricKG": "3180218781"
+    },
+    {
+     "year": "2025",
+     "urf": "0717800 - PORTO DE ITAGUAI",
+     "metricFOB": "2024232731",
+     "metricKG": "10861240770"
+    }
+   ]
+  },
+  {
+   "rotulo": "portos",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "urf"
+   ],
+   "n_linhas": 75,
+   "exemplo": [
+    {
+     "year": "2026",
+     "urf": "0817800 - PORTO DE SANTOS",
+     "metricFOB": "6757285486",
+     "metricKG": "2952386805"
+    },
+    {
+     "year": "2026",
+     "urf": "0717600 - PORTO DO RIO DE JANEIRO",
+     "metricFOB": "4101863908",
+     "metricKG": "446680685"
+    },
+    {
+     "year": "2026",
+     "urf": "0917800 - PORTO DE PARANAGUA",
+     "metricFOB": "2139637476",
+     "metricKG": "1727103737"
+    }
+   ]
+  },
+  {
+   "rotulo": "portos",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "urf"
+   ],
+   "n_linhas": 80,
+   "exemplo": [
+    {
+     "year": "2025",
+     "urf": "0817800 - PORTO DE SANTOS",
+     "metricFOB": "6178791712",
+     "metricKG": "2486673859"
+    },
+    {
+     "year": "2025",
+     "urf": "0817700 - AEROPORTO INTERNACIONAL DE VIRACOPOS",
+     "metricFOB": "1931933027",
+     "metricKG": "6074560"
+    },
+    {
+     "year": "2025",
+     "urf": "0817600 - AEROPORTO INTERNACIONAL DE SAO PAULO/GUARULHOS",
+     "metricFOB": "1469221257",
+     "metricKG": "10039832"
+    }
+   ]
+  },
+  {
+   "rotulo": "vias",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "via"
+   ],
+   "n_linhas": 11,
+   "exemplo": [
+    {
+     "year": "2026",
+     "via": "MARITIMA",
+     "metricFOB": "30531046242",
+     "metricKG": "73136624321"
+    },
+    {
+     "year": "2026",
+     "via": "RODOVIARIA",
+     "metricFOB": "2019536958",
+     "metricKG": "726617828"
+    },
+    {
+     "year": "2026",
+     "via": "AEREA",
+     "metricFOB": "1918058803",
+     "metricKG": "223863910"
+    }
+   ]
+  },
+  {
+   "rotulo": "vias",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "via"
+   ],
+   "n_linhas": 11,
+   "exemplo": [
+    {
+     "year": "2025",
+     "via": "MARITIMA",
+     "metricFOB": "24026079811",
+     "metricKG": "66609145899"
+    },
+    {
+     "year": "2025",
+     "via": "AEREA",
+     "metricFOB": "2121047996",
+     "metricKG": "189422413"
+    },
+    {
+     "year": "2025",
+     "via": "RODOVIARIA",
+     "metricFOB": "1822379191",
+     "metricKG": "672351010"
+    }
+   ]
+  },
+  {
+   "rotulo": "vias",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "via"
+   ],
+   "n_linhas": 8,
+   "exemplo": [
+    {
+     "year": "2026",
+     "via": "MARITIMA",
+     "metricFOB": "18231570094",
+     "metricKG": "13126569173"
+    },
+    {
+     "year": "2026",
+     "via": "AEREA",
+     "metricFOB": "7921504768",
+     "metricKG": "638557804"
+    },
+    {
+     "year": "2026",
+     "via": "RODOVIARIA",
+     "metricFOB": "1063831707",
+     "metricKG": "838246414"
+    }
+   ]
+  },
+  {
+   "rotulo": "vias",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "via"
+   ],
+   "n_linhas": 9,
+   "exemplo": [
+    {
+     "year": "2025",
+     "via": "MARITIMA",
+     "metricFOB": "15816251147",
+     "metricKG": "13252442201"
+    },
+    {
+     "year": "2025",
+     "via": "AEREA",
+     "metricFOB": "5354565116",
+     "metricKG": "23487663"
+    },
+    {
+     "year": "2025",
+     "via": "RODOVIARIA",
+     "metricFOB": "1020194467",
+     "metricKG": "831702433"
+    }
+   ]
+  },
+  {
+   "rotulo": "produto_pais",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "heading",
+    "country"
+   ],
+   "n_linhas": 26649,
+   "exemplo": [
+    {
+     "year": "2026",
+     "headingCode": "2709",
+     "heading": "Óleos brutos de petróleo ou de minerais betuminosos",
+     "country": "China",
+     "metricFOB": "3739900334",
+     "metricKG": "5362609937"
+    },
+    {
+     "year": "2026",
+     "headingCode": "1201",
+     "heading": "Soja, mesmo triturada",
+     "country": "China",
+     "metricFOB": "1378272044",
+     "metricKG": "2793640390"
+    },
+    {
+     "year": "2026",
+     "headingCode": "2601",
+     "heading": "Minérios de ferro e seus concentrados, incluídas as pirites de ferro ustuladas (cinzas de pirites)",
+     "country": "China",
+     "metricFOB": "1162863691",
+     "metricKG": "23543740423"
+    }
+   ]
+  },
+  {
+   "rotulo": "produto_pais",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "heading",
+    "country"
+   ],
+   "n_linhas": 27207,
+   "exemplo": [
+    {
+     "year": "2025",
+     "headingCode": "2709",
+     "heading": "Óleos brutos de petróleo ou de minerais betuminosos",
+     "country": "China",
+     "metricFOB": "2138339249",
+     "metricKG": "5108747955"
+    },
+    {
+     "year": "2025",
+     "headingCode": "2601",
+     "heading": "Minérios de ferro e seus concentrados, incluídas as pirites de ferro ustuladas (cinzas de pirites)",
+     "country": "China",
+     "metricFOB": "1754210757",
+     "metricKG": "24243366016"
+    },
+    {
+     "year": "2025",
+     "headingCode": "1201",
+     "heading": "Soja, mesmo triturada",
+     "country": "China",
+     "metricFOB": "1745613207",
+     "metricKG": "4006150491"
+    }
+   ]
+  },
+  {
+   "rotulo": "produto_pais",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "heading",
+    "country"
+   ],
+   "n_linhas": 18816,
+   "exemplo": [
+    {
+     "year": "2026",
+     "headingCode": "8905",
+     "heading": "Barcos-faróis, barcos-bombas, dragas, guindastes flutuantes e outras embarcações em que a navegação é acessória da função principal; docas flutuantes; plataformas de perfuração ou de exploração, flutuantes ou submersíveis",
+     "country": "Singapura",
+     "metricFOB": "2959022843",
+     "metricKG": "115386000"
+    },
+    {
+     "year": "2026",
+     "headingCode": "2710",
+     "heading": "Óleos de petróleo ou de minerais betuminosos, exceto óleos brutos; preparações não especificadas nem compreendidas noutras posições, contendo, em peso, 70 % ou mais de óleos de petróleo ou de minerais betuminosos, os quais devem constituir o seu elemento",
+     "country": "Estados Unidos",
+     "metricFOB": "1666789199",
+     "metricKG": "1372813472"
+    },
+    {
+     "year": "2026",
+     "headingCode": "8703",
+     "heading": "Automóveis de passageiros e outros veículos automóveis principalmente concebidos para o transporte de pessoas (exceto os da posição 8702), incluídos os veículos de uso misto (station wagons) e os automóveis de corrida",
+     "country": "China",
+     "metricFOB": "622048303",
+     "metricKG": "67282817"
+    }
+   ]
+  },
+  {
+   "rotulo": "produto_pais",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "heading",
+    "country"
+   ],
+   "n_linhas": 18685,
+   "exemplo": [
+    {
+     "year": "2025",
+     "headingCode": "2710",
+     "heading": "Óleos de petróleo ou de minerais betuminosos, exceto óleos brutos; preparações não especificadas nem compreendidas noutras posições, contendo, em peso, 70 % ou mais de óleos de petróleo ou de minerais betuminosos, os quais devem constituir o seu elemento",
+     "country": "Estados Unidos",
+     "metricFOB": "773226416",
+     "metricKG": "1105685905"
+    },
+    {
+     "year": "2025",
+     "headingCode": "8411",
+     "heading": "Turborreactores, turbopropulsores e outras turbinas a gás",
+     "country": "Estados Unidos",
+     "metricFOB": "705378001",
+     "metricKG": "195863"
+    },
+    {
+     "year": "2025",
+     "headingCode": "8703",
+     "heading": "Automóveis de passageiros e outros veículos automóveis principalmente concebidos para o transporte de pessoas (exceto os da posição 8702), incluídos os veículos de uso misto (station wagons) e os automóveis de corrida",
+     "country": "China",
+     "metricFOB": "429860503",
+     "metricKG": "46904359"
+    }
+   ]
+  },
+  {
+   "rotulo": "produto_estado",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "heading",
+    "state"
+   ],
+   "n_linhas": 8441,
+   "exemplo": [
+    {
+     "year": "2026",
+     "headingCode": "2709",
+     "heading": "Óleos brutos de petróleo ou de minerais betuminosos",
+     "state": "Rio de Janeiro",
+     "metricFOB": "5916734044",
+     "metricKG": "8451030337"
+    },
+    {
+     "year": "2026",
+     "headingCode": "2709",
+     "heading": "Óleos brutos de petróleo ou de minerais betuminosos",
+     "state": "Não Declarada",
+     "metricFOB": "1402758110",
+     "metricKG": "2062763345"
+    },
+    {
+     "year": "2026",
+     "headingCode": "0901",
+     "heading": "Café, mesmo torrado ou descafeinado; cascas e películas de café; sucedâneos do café contendo café em qualquer proporção",
+     "state": "Minas Gerais",
+     "metricFOB": "1058708038",
+     "metricKG": "171430724"
+    }
+   ]
+  },
+  {
+   "rotulo": "produto_estado",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "heading",
+    "state"
+   ],
+   "n_linhas": 8248,
+   "exemplo": [
+    {
+     "year": "2025",
+     "headingCode": "2709",
+     "heading": "Óleos brutos de petróleo ou de minerais betuminosos",
+     "state": "Rio de Janeiro",
+     "metricFOB": "3114313170",
+     "metricKG": "7485787178"
+    },
+    {
+     "year": "2025",
+     "headingCode": "0901",
+     "heading": "Café, mesmo torrado ou descafeinado; cascas e películas de café; sucedâneos do café contendo café em qualquer proporção",
+     "state": "Minas Gerais",
+     "metricFOB": "1195054876",
+     "metricKG": "159007190"
+    },
+    {
+     "year": "2025",
+     "headingCode": "2601",
+     "heading": "Minérios de ferro e seus concentrados, incluídas as pirites de ferro ustuladas (cinzas de pirites)",
+     "state": "Pará",
+     "metricFOB": "1106167973",
+     "metricKG": "14723618000"
+    }
+   ]
+  },
+  {
+   "rotulo": "produto_estado",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "heading",
+    "state"
+   ],
+   "n_linhas": 11337,
+   "exemplo": [
+    {
+     "year": "2026",
+     "headingCode": "8905",
+     "heading": "Barcos-faróis, barcos-bombas, dragas, guindastes flutuantes e outras embarcações em que a navegação é acessória da função principal; docas flutuantes; plataformas de perfuração ou de exploração, flutuantes ou submersíveis",
+     "state": "Rio de Janeiro",
+     "metricFOB": "2959022843",
+     "metricKG": "115386000"
+    },
+    {
+     "year": "2026",
+     "headingCode": "2710",
+     "heading": "Óleos de petróleo ou de minerais betuminosos, exceto óleos brutos; preparações não especificadas nem compreendidas noutras posições, contendo, em peso, 70 % ou mais de óleos de petróleo ou de minerais betuminosos, os quais devem constituir o seu elemento",
+     "state": "São Paulo",
+     "metricFOB": "666717468",
+     "metricKG": "539415133"
+    },
+    {
+     "year": "2026",
+     "headingCode": "2710",
+     "heading": "Óleos de petróleo ou de minerais betuminosos, exceto óleos brutos; preparações não especificadas nem compreendidas noutras posições, contendo, em peso, 70 % ou mais de óleos de petróleo ou de minerais betuminosos, os quais devem constituir o seu elemento",
+     "state": "Maranhão",
+     "metricFOB": "478573470",
+     "metricKG": "407285074"
+    }
+   ]
+  },
+  {
+   "rotulo": "produto_estado",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "heading",
+    "state"
+   ],
+   "n_linhas": 11259,
+   "exemplo": [
+    {
+     "year": "2025",
+     "headingCode": "8411",
+     "heading": "Turborreactores, turbopropulsores e outras turbinas a gás",
+     "state": "Rio de Janeiro",
+     "metricFOB": "870012940",
+     "metricKG": "246068"
+    },
+    {
+     "year": "2025",
+     "headingCode": "2710",
+     "heading": "Óleos de petróleo ou de minerais betuminosos, exceto óleos brutos; preparações não especificadas nem compreendidas noutras posições, contendo, em peso, 70 % ou mais de óleos de petróleo ou de minerais betuminosos, os quais devem constituir o seu elemento",
+     "state": "São Paulo",
+     "metricFOB": "533236599",
+     "metricKG": "724316384"
+    },
+    {
+     "year": "2025",
+     "headingCode": "3004",
+     "heading": "Medicamentos (exceto os produtos das posições 3002, 3005 ou 3006) constituídos por produtos misturados ou não misturados, preparados para fins terapêuticos ou profilácticos, apresentados em doses (incluindo os destinados a serem administrados por via sub",
+     "state": "São Paulo",
+     "metricFOB": "458762478",
+     "metricKG": "1876390"
+    }
+   ]
+  },
+  {
+   "rotulo": "produto_porto",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "heading",
+    "urf"
+   ],
+   "n_linhas": 14739,
+   "exemplo": [
+    {
+     "year": "2026",
+     "headingCode": "2709",
+     "heading": "Óleos brutos de petróleo ou de minerais betuminosos",
+     "urf": "0717800 - PORTO DE ITAGUAI",
+     "metricFOB": "2399742153",
+     "metricKG": "3561570811"
+    },
+    {
+     "year": "2026",
+     "headingCode": "2709",
+     "heading": "Óleos brutos de petróleo ou de minerais betuminosos",
+     "urf": "0710251 - IRF CAMPOS DOS GOYTACAZES",
+     "metricFOB": "2295014892",
+     "metricKG": "3249826674"
+    },
+    {
+     "year": "2026",
+     "headingCode": "2709",
+     "heading": "Óleos brutos de petróleo ou de minerais betuminosos",
+     "urf": "0710200 - NITEROI",
+     "metricFOB": "1376391106",
+     "metricKG": "1981129538"
+    }
+   ]
+  },
+  {
+   "rotulo": "produto_porto",
+   "rota": "/general",
+   "fluxo": "export",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "heading",
+    "urf"
+   ],
+   "n_linhas": 14710,
+   "exemplo": [
+    {
+     "year": "2025",
+     "headingCode": "2709",
+     "heading": "Óleos brutos de petróleo ou de minerais betuminosos",
+     "urf": "0710251 - IRF CAMPOS DOS GOYTACAZES",
+     "metricFOB": "1235714453",
+     "metricKG": "2919048789"
+    },
+    {
+     "year": "2025",
+     "headingCode": "0901",
+     "heading": "Café, mesmo torrado ou descafeinado; cascas e películas de café; sucedâneos do café contendo café em qualquer proporção",
+     "urf": "0817800 - PORTO DE SANTOS",
+     "metricFOB": "1190047256",
+     "metricKG": "160526143"
+    },
+    {
+     "year": "2025",
+     "headingCode": "2601",
+     "heading": "Minérios de ferro e seus concentrados, incluídas as pirites de ferro ustuladas (cinzas de pirites)",
+     "urf": "0317903 - IRF SAO LUIS",
+     "metricFOB": "1106167973",
+     "metricKG": "14723618000"
+    }
+   ]
+  },
+  {
+   "rotulo": "produto_porto",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2026-11",
+    "2026-11"
+   ],
+   "detalhes": [
+    "heading",
+    "urf"
+   ],
+   "n_linhas": 14644,
+   "exemplo": [
+    {
+     "year": "2026",
+     "headingCode": "8905",
+     "heading": "Barcos-faróis, barcos-bombas, dragas, guindastes flutuantes e outras embarcações em que a navegação é acessória da função principal; docas flutuantes; plataformas de perfuração ou de exploração, flutuantes ou submersíveis",
+     "urf": "0717600 - PORTO DO RIO DE JANEIRO",
+     "metricFOB": "2959022843",
+     "metricKG": "115386000"
+    },
+    {
+     "year": "2026",
+     "headingCode": "2710",
+     "heading": "Óleos de petróleo ou de minerais betuminosos, exceto óleos brutos; preparações não especificadas nem compreendidas noutras posições, contendo, em peso, 70 % ou mais de óleos de petróleo ou de minerais betuminosos, os quais devem constituir o seu elemento",
+     "urf": "0817800 - PORTO DE SANTOS",
+     "metricFOB": "513992666",
+     "metricKG": "418675499"
+    },
+    {
+     "year": "2026",
+     "headingCode": "2710",
+     "heading": "Óleos de petróleo ou de minerais betuminosos, exceto óleos brutos; preparações não especificadas nem compreendidas noutras posições, contendo, em peso, 70 % ou mais de óleos de petróleo ou de minerais betuminosos, os quais devem constituir o seu elemento",
+     "urf": "0317903 - IRF SAO LUIS",
+     "metricFOB": "485085215",
+     "metricKG": "412305334"
+    }
+   ]
+  },
+  {
+   "rotulo": "produto_porto",
+   "rota": "/general",
+   "fluxo": "import",
+   "periodo": [
+    "2025-11",
+    "2025-11"
+   ],
+   "detalhes": [
+    "heading",
+    "urf"
+   ],
+   "n_linhas": 13962,
+   "exemplo": [
+    {
+     "year": "2025",
+     "headingCode": "8411",
+     "heading": "Turborreactores, turbopropulsores e outras turbinas a gás",
+     "urf": "0717700 - AEROPORTO INTERNACIONAL DO RIO DE JANEIRO",
+     "metricFOB": "534691307",
+     "metricKG": "58207"
+    },
+    {
+     "year": "2025",
+     "headingCode": "8703",
+     "heading": "Automóveis de passageiros e outros veículos automóveis principalmente concebidos para o transporte de pessoas (exceto os da posição 8702), incluídos os veículos de uso misto (station wagons) e os automóveis de corrida",
+     "urf": "0727600 - PORTO DE VITORIA",
+     "metricFOB": "412619090",
+     "metricKG": "34438083"
+    },
+    {
+     "year": "2025",
+     "headingCode": "8708",
+     "heading": "Partes e acessórios dos veículos automóveis das posições 8701 a 8705",
+     "urf": "0817800 - PORTO DE SANTOS",
+     "metricFOB": "400700824",
+     "metricKG": "48370224"
+    }
+   ]
+  }
+ ],
  "dates_updated": {
   "data": {
    "updated": "2026-12-04",
