@@ -3688,6 +3688,7 @@
 /produto/0105-galos-galinhas-patos-gansos-perus-peruas-e-galinha/paraguai/
 /produto/0105-galos-galinhas-patos-gansos-perus-peruas-e-galinha/peru/
 /produto/0105-galos-galinhas-patos-gansos-perus-peruas-e-galinha/venezuela/
+/produto/0105-galos-galinhas-patos-gansos-perus/
 /produto/0106-outros-animais-vivos/
 /produto/0201-carne-bovina-fresca-ou-refrigerada/
 /produto/0201-carne-bovina-fresca-ou-refrigerada/alemanha/
@@ -3790,6 +3791,7 @@
 /produto/0204-carnes-de-animais-das-especies-ovina-ou-caprina-fr/
 /produto/0204-carnes-de-animais-das-especies-ovina-ou-caprina-fr/uruguai/
 /produto/0205-carnes-de-animais-das-especies-cavalar-asinina-e-m/
+/produto/0206-miudezas-comestiveis-de-animais-das-especies-bovin/
 /produto/0206-miudos-de-boi-porco-e-outros-animais/
 /produto/0206-miudos-de-boi-porco-e-outros-animais/china/
 /produto/0206-miudos-de-boi-porco-e-outros-animais/congo-republica-democratica/
@@ -3873,6 +3875,7 @@
 /produto/0207-carne-de-frango-e-outras-aves/turquia/
 /produto/0207-carne-de-frango-e-outras-aves/vietna/
 /produto/0208-outras-carnes-e-miudezas-comestiveis-frescas-refri/
+/produto/0208-outras-carnes-e-miudezas-comestiveis-frescas/
 /produto/0209-toucinho-sem-partes-magras-gorduras-de-porco-e-de/
 /produto/0210-carnes-e-miudezas-comestiveis-salgadas-ou-em-salmo/
 /produto/0210-carnes-e-miudezas-comestiveis-salgadas-ou-em-salmo/alemanha/
@@ -3883,6 +3886,7 @@
 /produto/0210-carnes-e-miudezas-comestiveis-salgadas-ou-em-salmo/paises-baixos-holanda/
 /produto/0210-carnes-e-miudezas-comestiveis-salgadas-ou-em-salmo/reino-unido/
 /produto/0301-peixes-vivos/
+/produto/0302-peixes-frescos-ou-refrigerados/
 /produto/0302-peixes-frescos/
 /produto/0302-peixes-frescos/chile/
 /produto/0302-peixes-frescos/estados-unidos/
@@ -3914,6 +3918,7 @@
 /produto/0308-invertebrados-aquaticos-exceto-crustaceos-e-molusc/
 /produto/0309-farinhas-pos-e-pellets-de-peixe-crustaceos/
 /produto/0401-leite-e-nata-nao-concentrados-nem-adicionados-de-a/
+/produto/0402-leite-e-nata-concentrados-ou-adicionados-de-acucar/
 /produto/0402-leite-em-po-e-condensado/
 /produto/0402-leite-em-po-e-condensado/argentina/
 /produto/0402-leite-em-po-e-condensado/chile/
@@ -3981,6 +3986,7 @@
 /produto/0703-cebolas-chalotas-alho-comum-alho-porro-e-outros-pr/china/
 /produto/0703-cebolas-chalotas-alho-comum-alho-porro-e-outros-pr/egito/
 /produto/0703-cebolas-chalotas-alho-comum-alho-porro-e-outros-pr/paises-baixos-holanda/
+/produto/0703-cebolas-chalotas-alho-comum/
 /produto/0704-couves-couve-flor-repolho-ou-couve-frisada/
 /produto/0705-alface-lactuca-sativa-e-chicorias-cichorium-spp-fr/
 /produto/0706-cenouras-nabos-beterrabas-para-salada-cercefi-aipo/
@@ -4003,6 +4009,7 @@
 /produto/0713-feijao-lentilha-e-outros-graos-secos/paquistao/
 /produto/0713-feijao-lentilha-e-outros-graos-secos/tailandia/
 /produto/0713-feijao-lentilha-e-outros-graos-secos/vietna/
+/produto/0713-legumes-de-vagem-secos-em-grao-mesmo-pelados-ou-pa/
 /produto/0714-raizes-de-mandioca-de-araruta-e-de-salepo-topinamb/
 /produto/0714-raizes-de-mandioca-de-araruta-e-de-salepo-topinamb/argentina/
 /produto/0801-cocos-castanha-do-brasil-e-castanha-de-caju-fresco/
@@ -4015,6 +4022,7 @@
 /produto/0802-outras-frutas-de-casca-rija-frescas-ou-secas-mesmo/chile/
 /produto/0802-outras-frutas-de-casca-rija-frescas-ou-secas-mesmo/estados-unidos/
 /produto/0802-outras-frutas-de-casca-rija-frescas-ou-secas-mesmo/turquia/
+/produto/0802-outras-frutas-de-casca-rija-frescas-ou-secas/
 /produto/0803-bananas-frescas-ou-secas/
 /produto/0803-bananas-frescas-ou-secas/uruguai/
 /produto/0804-manga-abacate-abacaxi-e-outras-frutas-tropicais/
@@ -4026,6 +4034,7 @@
 /produto/0804-manga-abacate-abacaxi-e-outras-frutas-tropicais/paises-baixos-holanda/
 /produto/0804-manga-abacate-abacaxi-e-outras-frutas-tropicais/portugal/
 /produto/0804-manga-abacate-abacaxi-e-outras-frutas-tropicais/reino-unido/
+/produto/0804-tamaras-figos-ananases-abacaxis-abacates-goiabas/
 /produto/0805-citrinos-frescos-ou-secos/
 /produto/0805-citrinos-frescos-ou-secos/argentina/
 /produto/0805-citrinos-frescos-ou-secos/egito/
@@ -4320,6 +4329,7 @@
 /produto/1207-outras-sementes-e-frutos-oleaginosos-mesmo-tritura/turquia/
 /produto/1207-outras-sementes-e-frutos-oleaginosos-mesmo-tritura/vietna/
 /produto/1208-farinhas-de-sementes-ou-de-frutos-oleaginosos-exce/
+/produto/1208-farinhas-de-sementes-ou-de-frutos-oleaginosos/
 /produto/1209-sementes-frutos-e-esporos-para-sementeira/
 /produto/1209-sementes-frutos-e-esporos-para-sementeira/africa-do-sul/
 /produto/1209-sementes-frutos-e-esporos-para-sementeira/chile/
@@ -4328,6 +4338,7 @@
 /produto/1210-cones-de-lupulo-frescos-ou-secos-mesmo-triturados/
 /produto/1210-cones-de-lupulo-frescos-ou-secos-mesmo-triturados/alemanha/
 /produto/1210-cones-de-lupulo-frescos-ou-secos-mesmo-triturados/estados-unidos/
+/produto/1210-cones-de-lupulo-frescos-ou-secos/
 /produto/1211-plantas-partes-de-plantas-sementes-e-frutos/
 /produto/1211-plantas-partes-de-plantas-sementes-e-frutos/peru/
 /produto/1212-alfarroba-algas-beterraba-sacarina-e-cana-de-acuca/
@@ -4357,6 +4368,7 @@
 /produto/1502-gorduras-de-animais-das-especies-bovina-ovina-ou-c/paises-baixos-holanda/
 /produto/1502-gorduras-de-animais-das-especies-bovina-ovina-ou-c/paraguai/
 /produto/1504-gorduras-oleos-e-respectivas-fraccoes-de-peixes-ou/
+/produto/1504-gorduras-oleos-e-respectivas-fraccoes/
 /produto/1505-suarda-e-substancias-gordas-dela-derivadas-incluin/
 /produto/1506-outras-gorduras-e-oleos-animais-e-respectivas-frac/
 /produto/1507-oleo-de-soja/
@@ -4381,6 +4393,7 @@
 /produto/1509-azeite-de-oliva/italia/
 /produto/1509-azeite-de-oliva/portugal/
 /produto/1509-azeite-de-oliva/tunisia/
+/produto/1509-azeite-de-oliveira-e-respectivas-fraccoes-mesmo-re/
 /produto/1510-outros-oleos-e-respectivas-fracoes/
 /produto/1511-oleo-de-palma-e-respectivas-fraccoes-mesmo-refinad/
 /produto/1511-oleo-de-palma-e-respectivas-fraccoes-mesmo-refinad/colombia/
@@ -4392,6 +4405,7 @@
 /produto/1513-oleos-de-coco-oleo-de-copra-de-palmiste-ou-de-baba/colombia/
 /produto/1513-oleos-de-coco-oleo-de-copra-de-palmiste-ou-de-baba/indonesia/
 /produto/1513-oleos-de-coco-oleo-de-copra-de-palmiste-ou-de-baba/malasia/
+/produto/1513-oleos-de-coco-oleo-de-copra/
 /produto/1514-oleos-de-nabo-silvestre-de-colza-ou-de-mostarda-e/
 /produto/1515-outras-gorduras-e-oleos-vegetais-e-respectivas-fra/
 /produto/1515-outras-gorduras-e-oleos-vegetais-e-respectivas-fra/arabia-saudita/
@@ -4511,6 +4525,7 @@
 /produto/1702-outros-acucares-incluidos-a-lactose-maltose-glicos/china/
 /produto/1702-outros-acucares-incluidos-a-lactose-maltose-glicos/estados-unidos/
 /produto/1702-outros-acucares-incluidos-a-lactose-maltose-glicos/paises-baixos-holanda/
+/produto/1702-outros-acucares-incluidos-a-lactose-maltose/
 /produto/1703-melacos-resultantes-da-extraccao-ou-refinacao-do-a/
 /produto/1704-produtos-de-confeitaria-sem-cacau/
 /produto/1704-produtos-de-confeitaria-sem-cacau/argentina/
@@ -4583,6 +4598,7 @@
 /produto/2002-tomates-preparados-ou-conservados-exceto-em-vinagr/
 /produto/2002-tomates-preparados-ou-conservados-exceto-em-vinagr/chile/
 /produto/2002-tomates-preparados-ou-conservados-exceto-em-vinagr/italia/
+/produto/2002-tomates-preparados-ou-conservados/
 /produto/2003-cogumelos-e-trufas-preparados-ou-conservados/
 /produto/2004-outros-produtos-horticolas-preparados-ou-conservad/
 /produto/2004-outros-produtos-horticolas-preparados-ou-conservad/argentina/
@@ -4594,6 +4610,7 @@
 /produto/2005-outros-produtos-horticolas-preparados-ou-conservad/egito/
 /produto/2005-outros-produtos-horticolas-preparados-ou-conservad/peru/
 /produto/2006-produtos-horticolas-frutas-cascas-de-frutas-e-outr/
+/produto/2006-produtos-horticolas-frutas/
 /produto/2007-doces-geleias-marmelades-pures-e-pastas-de-frutas/
 /produto/2008-frutas-e-outras-partes-comestiveis-de-plantas/
 /produto/2008-frutas-e-outras-partes-comestiveis-de-plantas/chile/
@@ -4674,6 +4691,7 @@
 /produto/2106-preparacoes-alimenticias-diversas/reino-unido/
 /produto/2106-preparacoes-alimenticias-diversas/uruguai/
 /produto/2106-preparacoes-alimenticias-diversas/venezuela/
+/produto/2106-preparacoes-alimenticias-nao-especificadas-nem-com/
 /produto/2201-aguas-incluidas-as-aguas-minerais-naturais-ou-arti/
 /produto/2202-aguas-incluidas-as-aguas-minerais-e-as-aguas-gasei/
 /produto/2202-aguas-incluidas-as-aguas-minerais-e-as-aguas-gasei/austria/
@@ -4759,6 +4777,7 @@
 /produto/2308-materias-vegetais-e-desperdicios-vegetais-residuos/
 /produto/2308-materias-vegetais-e-desperdicios-vegetais-residuos/china/
 /produto/2308-materias-vegetais-e-desperdicios-vegetais-residuos/paises-baixos-holanda/
+/produto/2308-materias-vegetais-e-desperdicios-vegetais/
 /produto/2309-racao-animal/
 /produto/2309-racao-animal/alemanha/
 /produto/2309-racao-animal/argentina/
@@ -4857,16 +4876,19 @@
 /produto/2510-fosfatos-de-calcio-naturais-fosfatos-aluminocalcic/
 /produto/2510-fosfatos-de-calcio-naturais-fosfatos-aluminocalcic/egito/
 /produto/2510-fosfatos-de-calcio-naturais-fosfatos-aluminocalcic/peru/
+/produto/2510-fosfatos-de-calcio-naturais/
 /produto/2511-sulfato-de-bario-natural-baritina/
 /produto/2512-farinhas-siliciosas-fosseis-e-outras-terras-silici/
 /produto/2512-farinhas-siliciosas-fosseis-e-outras-terras-silici/mexico/
 /produto/2513-pedra-pomes/
 /produto/2514-ardosia-mesmo-desbastada-ou-simplesmente-cortada-a/
+/produto/2515-marmores-travertinos-granitos-belgas-e-outras-pedr/
 /produto/2515-marmores-travertinos/
 /produto/2515-marmores-travertinos/china/
 /produto/2516-granito-porfiro-basalto-arenito-e-outras-pedras-de/
 /produto/2516-granito-porfiro-basalto-arenito-e-outras-pedras-de/china/
 /produto/2516-granito-porfiro-basalto-arenito-e-outras-pedras-de/italia/
+/produto/2516-granito-porfiro-basalto/
 /produto/2517-calhaus-cascalho-pedras-britadas/
 /produto/2518-dolomite-mesmo-sinterizada-ou-calcinada/
 /produto/2519-carbonato-de-magnesio-natural-magnesite/
@@ -5347,6 +5369,7 @@
 /produto/2909-eteres-e-peroxidos-quimicos/india/
 /produto/2909-eteres-e-peroxidos-quimicos/malta/
 /produto/2909-eteres-e-peroxidos-quimicos/paises-baixos-holanda/
+/produto/2909-eteres-eteres-alcoois-eteres-fenois-eteres-alcoois/
 /produto/2910-epoxidos-epoxi-alcoois-epoxi-fenois-e-epoxi-eteres/
 /produto/2911-acetais-semi-acetais-mesmo-contendo-outras-funcoes/
 /produto/2912-aldeidos-mesmo-contendo-outras-funcoes-oxigenadas/
@@ -5450,6 +5473,7 @@
 /produto/2930-compostos-organicos-de-enxofre/japao/
 /produto/2930-compostos-organicos-de-enxofre/singapura/
 /produto/2930-compostos-organicos-de-enxofre/taiwan-formosa/
+/produto/2930-tiocompostos-organicos/
 /produto/2931-compostos-organo-inorganicos-glifosato-e-outros/
 /produto/2931-compostos-organo-inorganicos-glifosato-e-outros/china/
 /produto/2931-compostos-organo-inorganicos-glifosato-e-outros/estados-unidos/
@@ -5691,6 +5715,7 @@
 /produto/3204-materias-corantes-organicas-sinteticas-mesmo-de-co/colombia/
 /produto/3204-materias-corantes-organicas-sinteticas-mesmo-de-co/estados-unidos/
 /produto/3204-materias-corantes-organicas-sinteticas-mesmo-de-co/india/
+/produto/3204-materias-corantes-organicas-sinteticas/
 /produto/3205-lacas-corantes-e-suas-preparacoes/
 /produto/3205-lacas-corantes-e-suas-preparacoes/peru/
 /produto/3206-outras-materias-corantes/
@@ -5707,6 +5732,7 @@
 /produto/3207-pigmentos-opacificantes-e-cores-preparados-composi/espanha/
 /produto/3207-pigmentos-opacificantes-e-cores-preparados-composi/estados-unidos/
 /produto/3207-pigmentos-opacificantes-e-cores-preparados-composi/italia/
+/produto/3207-pigmentos-opacificantes-e-cores-preparados/
 /produto/3208-tintas-e-vernizes-a-base-de-polimeros-sinteticos-o/
 /produto/3208-tintas-e-vernizes-a-base-de-polimeros-sinteticos-o/alemanha/
 /produto/3208-tintas-e-vernizes-a-base-de-polimeros-sinteticos-o/argentina/
@@ -5722,6 +5748,7 @@
 /produto/3211-secantes-preparados/
 /produto/3212-pigmentos-dispersos-em-meios-nao-aquosos-no-estado/
 /produto/3212-pigmentos-dispersos-em-meios-nao-aquosos-no-estado/china/
+/produto/3212-pigmentos-dispersos-em-meios-nao-aquosos/
 /produto/3213-cores-para-pintura-artistica-actividades-educativa/
 /produto/3214-mastique-de-vidraceiro-cimentos-de-resina-e-outros/
 /produto/3214-mastique-de-vidraceiro-cimentos-de-resina-e-outros/alemanha/
@@ -5808,6 +5835,7 @@
 /produto/3401-saboes/colombia/
 /produto/3401-saboes/paraguai/
 /produto/3401-saboes/peru/
+/produto/3402-agentes-organicos-de-superficie/
 /produto/3402-detergentes-e-tensoativos/
 /produto/3402-detergentes-e-tensoativos/alemanha/
 /produto/3402-detergentes-e-tensoativos/argentina/
@@ -5907,6 +5935,7 @@
 /produto/3803-tall-oil-mesmo-refinado/
 /produto/3804-lixivias-residuais-da-fabricacao-de-pasta-de-celul/
 /produto/3804-lixivias-residuais-da-fabricacao-de-pasta-de-celul/estados-unidos/
+/produto/3805-essencias-de-terebintina-de-pinheiro-ou-provenient/
 /produto/3805-essencias-de-terebintina/
 /produto/3805-essencias-de-terebintina/india/
 /produto/3805-essencias-de-terebintina/japao/
@@ -6000,6 +6029,7 @@
 /produto/3822-reagentes-de-diagnostico-e-laboratorio/reino-unido/
 /produto/3822-reagentes-de-diagnostico-e-laboratorio/suecia/
 /produto/3822-reagentes-de-diagnostico-e-laboratorio/taiwan-formosa/
+/produto/3822-reagentes-de-diagnostico-ou-de-laboratorio/
 /produto/3823-acidos-gordos-monocarboxilicos-industriais/
 /produto/3823-acidos-gordos-monocarboxilicos-industriais/alemanha/
 /produto/3823-acidos-gordos-monocarboxilicos-industriais/argentina/
@@ -6008,6 +6038,7 @@
 /produto/3823-acidos-gordos-monocarboxilicos-industriais/indonesia/
 /produto/3823-acidos-gordos-monocarboxilicos-industriais/malasia/
 /produto/3823-acidos-gordos-monocarboxilicos-industriais/paises-baixos-holanda/
+/produto/3824-aglutinantes-preparados-para-moldes-ou-para-nucleo/
 /produto/3824-preparacoes-quimicas-industriais/
 /produto/3824-preparacoes-quimicas-industriais/alemanha/
 /produto/3824-preparacoes-quimicas-industriais/argentina/
@@ -6031,6 +6062,7 @@
 /produto/3826-biodiesel-e-suas-misturas-que-nao-contenham-ou-que/belgica/
 /produto/3826-biodiesel-e-suas-misturas-que-nao-contenham-ou-que/espanha/
 /produto/3826-biodiesel-e-suas-misturas-que-nao-contenham-ou-que/paises-baixos-holanda/
+/produto/3826-biodiesel-e-suas-misturas/
 /produto/3827-misturas-que-contenham-derivados-halogenados-do-me/
 /produto/3827-misturas-que-contenham-derivados-halogenados-do-me/china/
 /produto/3901-polietileno/
@@ -6062,6 +6094,7 @@
 /produto/3901-polietileno/taiwan-formosa/
 /produto/3901-polietileno/uruguai/
 /produto/3901-polietileno/vietna/
+/produto/3902-polimeros-de-propileno-ou-de-outras-olefinas-em-fo/
 /produto/3902-polipropileno/
 /produto/3902-polipropileno/alemanha/
 /produto/3902-polipropileno/arabia-saudita/
@@ -6092,6 +6125,7 @@
 /produto/3903-polimeros-de-estireno-em-formas-primarias/estados-unidos/
 /produto/3903-polimeros-de-estireno-em-formas-primarias/paises-baixos-holanda/
 /produto/3903-polimeros-de-estireno-em-formas-primarias/taiwan-formosa/
+/produto/3904-polimeros-de-cloreto-de-vinilo-ou-de-outras-olefin/
 /produto/3904-pvc/
 /produto/3904-pvc/alemanha/
 /produto/3904-pvc/argentina/
@@ -6201,6 +6235,7 @@
 /produto/3917-tubos-e-conexoes-de-plastico/servia/
 /produto/3917-tubos-e-conexoes-de-plastico/tcheca-republica/
 /produto/3917-tubos-e-conexoes-de-plastico/uruguai/
+/produto/3917-tubos-e-seus-acessorios-de-plastico/
 /produto/3918-revestimentos-de-pavimentos-de-plastico-mesmo-auto/
 /produto/3918-revestimentos-de-pavimentos-de-plastico-mesmo-auto/china/
 /produto/3919-chapas-folhas-tiras-fitas-peliculas-e-outras-forma/
@@ -6238,6 +6273,7 @@
 /produto/3920-chapas-e-filmes-de-plastico/tailandia/
 /produto/3920-chapas-e-filmes-de-plastico/taiwan-formosa/
 /produto/3920-chapas-e-filmes-de-plastico/uruguai/
+/produto/3920-outras-chapas-folhas-peliculas-tiras-e-laminas/
 /produto/3921-outras-chapas-folhas-peliculas-tiras-e-laminas-de/
 /produto/3921-outras-chapas-folhas-peliculas-tiras-e-laminas-de/alemanha/
 /produto/3921-outras-chapas-folhas-peliculas-tiras-e-laminas-de/argentina/
@@ -6250,6 +6286,7 @@
 /produto/3921-outras-chapas-folhas-peliculas-tiras-e-laminas-de/turquia/
 /produto/3922-banheiras-chuveiros-pias-lavatorios-bides/
 /produto/3922-banheiras-chuveiros-pias-lavatorios-bides/china/
+/produto/3923-artigos-de-transporte-ou-de-embalagem-de-plastico/
 /produto/3923-embalagens-plasticas-e-tampas/
 /produto/3923-embalagens-plasticas-e-tampas/alemanha/
 /produto/3923-embalagens-plasticas-e-tampas/argentina/
@@ -6267,6 +6304,7 @@
 /produto/3924-servicos-de-mesa-e-outros-artigos-de-uso-domestico/paraguai/
 /produto/3925-artefactos-para-apetrechamento-de-construcoes-de-p/
 /produto/3925-artefactos-para-apetrechamento-de-construcoes-de-p/china/
+/produto/3926-outras-obras-de-plastico-e-obras-de-outras-materia/
 /produto/3926-outras-obras-de-plastico/
 /produto/3926-outras-obras-de-plastico/alemanha/
 /produto/3926-outras-obras-de-plastico/argentina/
@@ -6298,6 +6336,7 @@
 /produto/4001-borracha-natural-balata-guta-percha-guaiule/romenia/
 /produto/4001-borracha-natural-balata-guta-percha-guaiule/tailandia/
 /produto/4001-borracha-natural-balata-guta-percha-guaiule/vietna/
+/produto/4002-borracha-sintetica-e-borracha-artificial-derivada/
 /produto/4002-borracha-sintetica/
 /produto/4002-borracha-sintetica/alemanha/
 /produto/4002-borracha-sintetica/argentina/
@@ -6324,6 +6363,7 @@
 /produto/4007-fios-e-cordas-de-borracha-vulcanizada/
 /produto/4007-fios-e-cordas-de-borracha-vulcanizada/malasia/
 /produto/4008-chapas-folhas-tiras-varetas-e-perfis-de-borracha-v/
+/produto/4008-chapas-folhas-tiras-varetas-e-perfis/
 /produto/4009-tubos-de-borracha-vulcanizada-nao-endurecida/
 /produto/4009-tubos-de-borracha-vulcanizada-nao-endurecida/alemanha/
 /produto/4009-tubos-de-borracha-vulcanizada-nao-endurecida/argentina/
@@ -6376,6 +6416,7 @@
 /produto/4013-camaras-de-ar-de-borracha/china/
 /produto/4014-artigos-de-higiene-ou-de-farmacia-de-borracha-vulc/
 /produto/4014-artigos-de-higiene-ou-de-farmacia-de-borracha-vulc/china/
+/produto/4014-artigos-de-higiene-ou-de-farmacia/
 /produto/4015-vestuario-e-seus-acessorios-de-borracha-vulcanizad/
 /produto/4015-vestuario-e-seus-acessorios-de-borracha-vulcanizad/argentina/
 /produto/4015-vestuario-e-seus-acessorios-de-borracha-vulcanizad/china/
@@ -6383,6 +6424,7 @@
 /produto/4015-vestuario-e-seus-acessorios-de-borracha-vulcanizad/malasia/
 /produto/4015-vestuario-e-seus-acessorios-de-borracha-vulcanizad/sri-lanka/
 /produto/4015-vestuario-e-seus-acessorios-de-borracha-vulcanizad/tailandia/
+/produto/4016-outras-obras-de-borracha-vulcanizada-nao-endurecid/
 /produto/4016-pecas-de-borracha/
 /produto/4016-pecas-de-borracha/alemanha/
 /produto/4016-pecas-de-borracha/argentina/
@@ -6465,6 +6507,7 @@
 /produto/4404-arcos-de-madeira/
 /produto/4405-la-de-madeira/
 /produto/4406-dormentes-de-madeira-para-vias-ferreas-ou-semelhan/
+/produto/4407-madeira-serrada-ou-endireitada-longitudinalmente/
 /produto/4407-madeira-serrada/
 /produto/4407-madeira-serrada/arabia-saudita/
 /produto/4407-madeira-serrada/china/
@@ -6484,6 +6527,7 @@
 /produto/4407-madeira-serrada/tailandia/
 /produto/4407-madeira-serrada/uruguai/
 /produto/4407-madeira-serrada/vietna/
+/produto/4408-folhas-para-folheados-folhas-para-contraplacados-o/
 /produto/4408-folhas-para-folheados/
 /produto/4408-folhas-para-folheados/india/
 /produto/4409-madeira-perfilada-com-espigas-ranhuras-filetes-ent/
@@ -6521,10 +6565,12 @@
 /produto/4412-madeira-contraplacada-ou-compensada-madeira-folhea/suecia/
 /produto/4413-madeira-densificada-em-blocos-pranchas-laminas-ou/
 /produto/4414-molduras-de-madeira-para-quadros-fotografias-espel/
+/produto/4414-molduras-de-madeira-para-quadros-fotografias/
 /produto/4415-caixotes-caixas-engradados-barricas-e-embalagens-s/
 /produto/4415-caixotes-caixas-engradados-barricas-e-embalagens-s/suecia/
 /produto/4416-barris-cubas-balsas-dornas-e-outras-obras-de-tanue/
 /produto/4417-ferramentas-armacoes-e-cabos-de-ferramentas-de-esc/
+/produto/4417-ferramentas-armacoes-e-cabos-de-ferramentas/
 /produto/4418-obras-de-carpintaria-para-construcoes-incluidos-os/
 /produto/4418-obras-de-carpintaria-para-construcoes-incluidos-os/estados-unidos/
 /produto/4418-obras-de-carpintaria-para-construcoes-incluidos-os/franca/
@@ -6581,6 +6627,7 @@
 /produto/4703-celulose/turquia/
 /produto/4703-celulose/vietna/
 /produto/4704-pastas-quimicas-de-madeira-ao-bissulfito-exceto-pa/
+/produto/4704-pastas-quimicas-de-madeira-ao-bissulfito/
 /produto/4705-pastas-de-madeira-obtidas-por-combinacao-de-um-tra/
 /produto/4706-pastas-de-fibras-obtidas-a-partir-de-papel-ou-de-c/
 /produto/4706-pastas-de-fibras-obtidas-a-partir-de-papel-ou-de-c/china/
@@ -6690,6 +6737,7 @@
 /produto/4821-etiquetas-de-qualquer-especie-de-papel-ou-cartao-i/
 /produto/4821-etiquetas-de-qualquer-especie-de-papel-ou-cartao-i/china/
 /produto/4822-carreteis-bobinas-tubos-canelas-e-suportes-semelha/
+/produto/4823-outros-papeis-cartoes-pasta-ouate-de-celulose-e-ma/
 /produto/4823-outros-papeis-cartoes/
 /produto/4823-outros-papeis-cartoes/china/
 /produto/4901-livros-brochuras-e-impressos-semelhantes-mesmo-em/
@@ -6713,6 +6761,7 @@
 /produto/5004-fios-de-seda-nao-acondicionados-para-venda-a-retal/
 /produto/5005-fios-de-desperdicios-de-seda-nao-acondicionados-pa/
 /produto/5006-fios-de-seda-ou-de-desperdicios-de-seda-acondicion/
+/produto/5006-fios-de-seda-ou-de-desperdicios-de-seda/
 /produto/5007-tecidos-de-seda-ou-de-desperdicios-de-seda/
 /produto/5101-la-nao-cardada-nem-penteada/
 /produto/5101-la-nao-cardada-nem-penteada/uruguai/
@@ -6741,6 +6790,7 @@
 /produto/5202-desperdicios-de-algodao/
 /produto/5203-algodao-cardado-ou-penteado/
 /produto/5204-linhas-para-costurar-de-algodao-mesmo-acondicionad/
+/produto/5204-linhas-para-costurar-de-algodao/
 /produto/5205-fios-de-algodao-contendo-pelo-menos-85-em-peso-de/
 /produto/5205-fios-de-algodao-contendo-pelo-menos-85-em-peso-de/argentina/
 /produto/5205-fios-de-algodao-contendo-pelo-menos-85-em-peso-de/india/
@@ -6769,6 +6819,7 @@
 /produto/5310-tecidos-de-juta-ou-de-outras-fibras-texteis-liberi/
 /produto/5311-tecidos-de-outras-fibras-texteis-vegetais/
 /produto/5401-linhas-para-costurar-de-filamentos-sinteticos-ou-a/
+/produto/5402-fios-de-filamentos-sinteticos/
 /produto/5402-fios-sinteticos-nailon-poliester/
 /produto/5402-fios-sinteticos-nailon-poliester/china/
 /produto/5402-fios-sinteticos-nailon-poliester/coreia-do-sul/
@@ -6779,10 +6830,12 @@
 /produto/5402-fios-sinteticos-nailon-poliester/taiwan-formosa/
 /produto/5402-fios-sinteticos-nailon-poliester/vietna/
 /produto/5403-fios-de-filamentos-artificiais-nao-acondicionados/
+/produto/5403-fios-de-filamentos-artificiais/
 /produto/5404-monofilamentos-sinteticos/
 /produto/5404-monofilamentos-sinteticos/china/
 /produto/5405-monofilamentos-artificiais/
 /produto/5406-fios-de-filamentos-sinteticos-ou-artificiais/
+/produto/5407-tecidos-de-fios-de-filamentos-sinteticos/
 /produto/5407-tecidos-sinteticos/
 /produto/5407-tecidos-sinteticos/china/
 /produto/5407-tecidos-sinteticos/india/
@@ -6807,9 +6860,11 @@
 /produto/5509-fios-de-fibras-sinteticas-descontinuas-nao-acondic/
 /produto/5509-fios-de-fibras-sinteticas-descontinuas-nao-acondic/china/
 /produto/5509-fios-de-fibras-sinteticas-descontinuas-nao-acondic/india/
+/produto/5509-fios-de-fibras-sinteticas-descontinuas/
 /produto/5510-fios-de-fibras-artificiais-descontinuas-nao-acondi/
 /produto/5510-fios-de-fibras-artificiais-descontinuas-nao-acondi/china/
 /produto/5510-fios-de-fibras-artificiais-descontinuas-nao-acondi/indonesia/
+/produto/5510-fios-de-fibras-artificiais-descontinuas/
 /produto/5511-fios-de-fibras-sinteticas-ou-artificiais-descontin/
 /produto/5512-tecidos-de-fibras-sinteticas-descontinuas-contendo/
 /produto/5512-tecidos-de-fibras-sinteticas-descontinuas-contendo/turquia/
@@ -6833,14 +6888,17 @@
 /produto/5603-falsos-tecidos-mesmo-impregnados-revestidos-recobe/estados-unidos/
 /produto/5603-falsos-tecidos-mesmo-impregnados-revestidos-recobe/israel/
 /produto/5603-falsos-tecidos-mesmo-impregnados-revestidos-recobe/paraguai/
+/produto/5603-falsos-tecidos-mesmo-impregnados-revestidos/
 /produto/5604-fios-e-cordas-de-borracha-recobertos-de-texteis/
 /produto/5605-fios-metalicos-constituidos-por-fios-texteis-lamin/
+/produto/5605-fios-metalicos-constituidos-por-fios-texteis/
 /produto/5606-fios-revestidos-por-enrolamento/
 /produto/5606-fios-revestidos-por-enrolamento/china/
 /produto/5607-cordeis-cordas-e-cabos-entrancados-ou-nao-mesmo-im/
 /produto/5607-cordeis-cordas-e-cabos-entrancados-ou-nao-mesmo-im/estados-unidos/
 /produto/5608-redes-de-malhas-com-nos-em-panos-ou-em-peca-obtida/
 /produto/5608-redes-de-malhas-com-nos-em-panos-ou-em-peca-obtida/china/
+/produto/5608-redes-de-malhas-com-nos-em-panos-ou-em-peca/
 /produto/5609-artigos-de-fios-laminas-ou-formas-semelhantes-das/
 /produto/5701-tapetes-de-materias-texteis-de-pontos-nodados-ou-e/
 /produto/5702-tapetes-e-outros-revestimentos-para-pavimentos-de/
@@ -6871,6 +6929,7 @@
 /produto/5902-telas-para-pneumaticos-fabricadas-com-fios-de-alta/vietna/
 /produto/5903-tecidos-impregnados-revestidos-recobertos-ou-estra/
 /produto/5903-tecidos-impregnados-revestidos-recobertos-ou-estra/china/
+/produto/5903-tecidos-impregnados-revestidos/
 /produto/5904-linoleos-mesmo-recortados/
 /produto/5905-revestimento-para-paredes-de-materias-texteis/
 /produto/5906-tecidos-com-borracha-exceto-os-da-posicao-5902/
@@ -6902,6 +6961,7 @@
 /produto/6102-casacos-compridos-capas-anoraques-blusoes-e-semelh/china/
 /produto/6103-fatos-conjuntos-casacos-calcas-jardineiras-bermuda/
 /produto/6103-fatos-conjuntos-casacos-calcas-jardineiras-bermuda/china/
+/produto/6103-fatos-conjuntos-casacos-calcas-jardineiras/
 /produto/6104-fatos-de-saia-casaco-conjuntos-casacos-vestidos-sa/
 /produto/6104-fatos-de-saia-casaco-conjuntos-casacos-vestidos-sa/bangladesh/
 /produto/6104-fatos-de-saia-casaco-conjuntos-casacos-vestidos-sa/china/
@@ -6951,6 +7011,7 @@
 /produto/6203-fatos-conjuntos-casacos-calcas-jardineiras-bermuda/paraguai/
 /produto/6203-fatos-conjuntos-casacos-calcas-jardineiras-bermuda/turquia/
 /produto/6203-fatos-conjuntos-casacos-calcas-jardineiras-bermuda/vietna/
+/produto/6203-fatos-conjuntos-casacos-calcas-jardineiras/
 /produto/6204-fatos-de-saia-casaco-conjuntos-casacos-vestidos-sa/
 /produto/6204-fatos-de-saia-casaco-conjuntos-casacos-vestidos-sa/bangladesh/
 /produto/6204-fatos-de-saia-casaco-conjuntos-casacos-vestidos-sa/camboja/
@@ -6977,6 +7038,7 @@
 /produto/6211-fatos-de-treino-para-desporto-fatos-macacos-e-conj/china/
 /produto/6212-soutiens-cintas-espartilhos-suspensorios-ligas-e-a/
 /produto/6212-soutiens-cintas-espartilhos-suspensorios-ligas-e-a/china/
+/produto/6212-soutiens-cintas-espartilhos-suspensorios/
 /produto/6213-lencos-de-assoar-e-de-bolso/
 /produto/6214-xales-echarpes-lencos-de-pescoco-cachenes-cachecoi/
 /produto/6215-gravatas-lacos-e-plastroes/
@@ -7000,6 +7062,7 @@
 /produto/6307-outros-artefactos-confeccionados-incluidos-os-mold/china/
 /produto/6308-sortidos-constituidos-por-cortes-de-tecido-e-fios/
 /produto/6309-artefatos-de-materias-texteis-calcados-chapeus-e-a/
+/produto/6309-artefatos-de-materias-texteis-calcados/
 /produto/6310-trapos-cordeis-cordas-e-cabos-de-materias-texteis/
 /produto/6401-calcado-impermeavel-de-sola-exterior-e-parte-super/
 /produto/6402-calcados-de-borracha-e-plastico/
@@ -7018,6 +7081,7 @@
 /produto/6402-calcados-de-borracha-e-plastico/paraguai/
 /produto/6402-calcados-de-borracha-e-plastico/peru/
 /produto/6402-calcados-de-borracha-e-plastico/vietna/
+/produto/6402-outro-calcado-com-sola-exterior-e-parte-superior-d/
 /produto/6403-calcado-com-sola-exterior-de-borracha-plastico/
 /produto/6403-calcado-com-sola-exterior-de-borracha-plastico/argentina/
 /produto/6403-calcado-com-sola-exterior-de-borracha-plastico/chile/
@@ -7050,6 +7114,7 @@
 /produto/6601-guarda-chuvas-sombrinhas-e-guarda-sois/
 /produto/6601-guarda-chuvas-sombrinhas-e-guarda-sois/china/
 /produto/6602-bengalas-bengalas-assentos-chicotes-pingalins-e-ar/
+/produto/6602-bengalas-bengalas-assentos-chicotes/
 /produto/6603-partes-guarnicoes-e-acessorios-para-os-artefactos/
 /produto/6701-peles-e-outras-partes-de-aves-com-as-suas-penas-ou/
 /produto/6702-flores-folhagem-e-frutos-artificiais-e-suas-partes/
@@ -7095,12 +7160,14 @@
 /produto/6815-obras-de-pedra-ou-de-outras-materias-minerais/espanha/
 /produto/6815-obras-de-pedra-ou-de-outras-materias-minerais/estados-unidos/
 /produto/6815-obras-de-pedra-ou-de-outras-materias-minerais/turquia/
+/produto/6901-tijolos-placas-lajes-ladrilhos-e-outras-pecas-cera/
 /produto/6901-tijolos-placas-lajes/
 /produto/6902-tijolos-placas-lajes-ladrilhos-e-pecas-ceramicas-s/
 /produto/6902-tijolos-placas-lajes-ladrilhos-e-pecas-ceramicas-s/china/
 /produto/6903-outros-produtos-ceramicos-refractarios-que-nao-sej/
 /produto/6903-outros-produtos-ceramicos-refractarios-que-nao-sej/china/
 /produto/6904-tijolos-para-construcao-tijoleiras-tapa-vigas-e-pr/
+/produto/6904-tijolos-para-construcao-tijoleiras/
 /produto/6905-telhas-elementos-de-chamines-condutores-de-fumo-or/
 /produto/6906-tubos-calhas-ou-algerozes-e-acessorios-para-canali/
 /produto/6907-ladrilhos-e-placas-lajes-para-pavimentacao-ou-reve/
@@ -7144,6 +7211,7 @@
 /produto/7009-espelhos-de-vidro-mesmo-emoldurados-incluidos-os-e/argentina/
 /produto/7009-espelhos-de-vidro-mesmo-emoldurados-incluidos-os-e/china/
 /produto/7009-espelhos-de-vidro-mesmo-emoldurados-incluidos-os-e/estados-unidos/
+/produto/7009-espelhos-de-vidro-mesmo-emoldurados/
 /produto/7010-garrafoes-garrafas-frascos-boioes-vasos-embalagens/
 /produto/7010-garrafoes-garrafas-frascos-boioes-vasos-embalagens/argentina/
 /produto/7010-garrafoes-garrafas-frascos-boioes-vasos-embalagens/china/
@@ -7196,6 +7264,7 @@
 /produto/7108-ouro/reino-unido/
 /produto/7108-ouro/suica/
 /produto/7109-metais-comuns-ou-prata-folheados-ou-chapeados-plaq/
+/produto/7110-platina-em-formas-brutas-ou-semimanufacturadas-ou/
 /produto/7110-platina/
 /produto/7110-platina/africa-do-sul/
 /produto/7110-platina/alemanha/
@@ -7204,6 +7273,7 @@
 /produto/7110-platina/italia/
 /produto/7110-platina/reino-unido/
 /produto/7111-metais-comuns-prata-ou-ouro-folheados-ou-chapeados/
+/produto/7111-metais-comuns-prata-ou-ouro/
 /produto/7112-desperdicios-e-residuos-de-metais-preciosos-ou-de/
 /produto/7112-desperdicios-e-residuos-de-metais-preciosos-ou-de/belgica/
 /produto/7112-desperdicios-e-residuos-de-metais-preciosos-ou-de/emirados-arabes-unidos/
@@ -7219,6 +7289,7 @@
 /produto/7115-outras-obras-de-metais-preciosos-ou-de-metais-folh/
 /produto/7115-outras-obras-de-metais-preciosos-ou-de-metais-folh/alemanha/
 /produto/7116-obras-de-perolas-naturais-ou-cultivadas-de-pedras/
+/produto/7116-obras-de-perolas-naturais-ou-cultivadas/
 /produto/7117-bijutarias/
 /produto/7117-bijutarias/china/
 /produto/7118-moedas/
@@ -7341,6 +7412,7 @@
 /produto/7213-fio-maquina-de-ferro-ou-aco-nao-ligado/estados-unidos/
 /produto/7213-fio-maquina-de-ferro-ou-aco-nao-ligado/paraguai/
 /produto/7213-fio-maquina-de-ferro-ou-aco-nao-ligado/peru/
+/produto/7214-barras-de-ferro-ou-aco-nao-ligado-simplesmente-for/
 /produto/7214-vergalhoes-e-barras-de-aco/
 /produto/7214-vergalhoes-e-barras-de-aco/bolivia/
 /produto/7214-vergalhoes-e-barras-de-aco/chile/
@@ -7378,6 +7450,7 @@
 /produto/7220-produtos-laminados-planos-de-aco-inoxidavel-de-lar/
 /produto/7220-produtos-laminados-planos-de-aco-inoxidavel-de-lar/china/
 /produto/7220-produtos-laminados-planos-de-aco-inoxidavel-de-lar/suecia/
+/produto/7220-produtos-laminados-planos-de-aco-inoxidavel/
 /produto/7221-fio-maquina-de-aco-inoxidavel/
 /produto/7222-barras-e-perfis-de-aco-inoxidavel/
 /produto/7222-barras-e-perfis-de-aco-inoxidavel/alemanha/
@@ -7392,6 +7465,7 @@
 /produto/7224-aco-liga-em-lingotes-e-semiacabados/estados-unidos/
 /produto/7224-aco-liga-em-lingotes-e-semiacabados/polonia/
 /produto/7224-aco-liga-em-lingotes-e-semiacabados/uruguai/
+/produto/7224-outras-ligas-de-aco-em-lingotes-ou-outras-formas-p/
 /produto/7225-produtos-laminados-planos-de-outras-ligas-de-aco/
 /produto/7225-produtos-laminados-planos-de-outras-ligas-de-aco/alemanha/
 /produto/7225-produtos-laminados-planos-de-outras-ligas-de-aco/argentina/
@@ -7408,6 +7482,7 @@
 /produto/7226-produtos-laminados-planos-de-outras-ligas-de-aco-d/alemanha/
 /produto/7226-produtos-laminados-planos-de-outras-ligas-de-aco-d/china/
 /produto/7226-produtos-laminados-planos-de-outras-ligas-de-aco-d/japao/
+/produto/7226-produtos-laminados-planos-de-outras-ligas-de-aco/
 /produto/7227-fio-maquina-de-outras-ligas-de-aco/
 /produto/7228-barras-e-perfis-de-outras-ligas-de-aco/
 /produto/7228-barras-e-perfis-de-outras-ligas-de-aco/alemanha/
@@ -7459,6 +7534,7 @@
 /produto/7306-outros-tubos-e-perfis-ocos-de-ferro-ou-aco/italia/
 /produto/7306-outros-tubos-e-perfis-ocos-de-ferro-ou-aco/paraguai/
 /produto/7306-outros-tubos-e-perfis-ocos-de-ferro-ou-aco/uruguai/
+/produto/7307-acessorios-para-tubos-por-exemplo-unioes-cotovelos/
 /produto/7307-conexoes-para-tubos-de-aco/
 /produto/7307-conexoes-para-tubos-de-aco/alemanha/
 /produto/7307-conexoes-para-tubos-de-aco/china/
@@ -7499,6 +7575,7 @@
 /produto/7316-ancoras-fateixas-e-suas-partes-de-ferro-fundido-fe/china/
 /produto/7317-tachas-pregos-percevejos-e-artefatos-semelhantes-d/
 /produto/7317-tachas-pregos-percevejos-e-artefatos-semelhantes-d/china/
+/produto/7318-parafusos-pernos-ou-pinos-roscados-porcas-tira-fun/
 /produto/7318-parafusos-porcas-e-rebites/
 /produto/7318-parafusos-porcas-e-rebites/alemanha/
 /produto/7318-parafusos-porcas-e-rebites/argentina/
@@ -7528,6 +7605,7 @@
 /produto/7321-aquecedores-fogoes-de-sala-caldeiras-de-fornalha-f/
 /produto/7321-aquecedores-fogoes-de-sala-caldeiras-de-fornalha-f/china/
 /produto/7321-aquecedores-fogoes-de-sala-caldeiras-de-fornalha-f/paraguai/
+/produto/7321-aquecedores-fogoes-de-sala-caldeiras-de-fornalha/
 /produto/7322-radiadores-para-aquecimento-central-nao-eletricos/
 /produto/7323-artefactos-de-uso-domestico-e-suas-partes-de-ferro/
 /produto/7323-artefactos-de-uso-domestico-e-suas-partes-de-ferro/china/
@@ -7554,6 +7632,7 @@
 /produto/7326-outras-obras-de-ferro-e-aco/reino-unido/
 /produto/7326-outras-obras-de-ferro-e-aco/singapura/
 /produto/7326-outras-obras-de-ferro-e-aco/suecia/
+/produto/7326-outras-obras-de-ferro-ou-aco/
 /produto/7401-mates-de-cobre/
 /produto/7402-cobre-nao-refinado/
 /produto/7403-cobre-refinado/
@@ -7677,6 +7756,7 @@
 /produto/7606-chapas-de-aluminio/nigeria/
 /produto/7606-chapas-de-aluminio/paraguai/
 /produto/7606-chapas-de-aluminio/reino-unido/
+/produto/7606-chapas-e-tiras-de-aluminio-de-espessura-superior-a/
 /produto/7607-folhas-e-tiras-delgadas-de-aluminio-mesmo-impressa/
 /produto/7607-folhas-e-tiras-delgadas-de-aluminio-mesmo-impressa/alemanha/
 /produto/7607-folhas-e-tiras-delgadas-de-aluminio-mesmo-impressa/argentina/
@@ -7814,6 +7894,7 @@
 /produto/8210-aparelhos-mecanicos-de-acionamento-manual-pesando/
 /produto/8211-facas-de-lamina-cortante-ou-serrilhada-incluidas-a/
 /produto/8211-facas-de-lamina-cortante-ou-serrilhada-incluidas-a/china/
+/produto/8211-facas-de-lamina-cortante-ou-serrilhada/
 /produto/8212-navalhas-e-aparelhos-de-barbear-e-suas-laminas/
 /produto/8212-navalhas-e-aparelhos-de-barbear-e-suas-laminas/argentina/
 /produto/8212-navalhas-e-aparelhos-de-barbear-e-suas-laminas/estados-unidos/
@@ -7860,6 +7941,7 @@
 /produto/8309-rolhas-tampas-capsulas-para-garrafas-batoques-ou-t/italia/
 /produto/8309-rolhas-tampas-capsulas-para-garrafas-batoques-ou-t/peru/
 /produto/8310-placas-indicadoras-placas-sinalizadoras-placas-end/
+/produto/8310-placas-indicadoras-placas-sinalizadoras/
 /produto/8311-fios-varetas-tubos-chapas-electrodos-e-artefactos/
 /produto/8311-fios-varetas-tubos-chapas-electrodos-e-artefactos/china/
 /produto/8311-fios-varetas-tubos-chapas-electrodos-e-artefactos/peru/
@@ -7889,6 +7971,7 @@
 /produto/8407-motores-a-gasolina-e-flex/japao/
 /produto/8407-motores-a-gasolina-e-flex/mexico/
 /produto/8407-motores-a-gasolina-e-flex/reino-unido/
+/produto/8407-motores-de-pistao-alternativo-ou-rotativo/
 /produto/8408-motores-a-diesel/
 /produto/8408-motores-a-diesel/alemanha/
 /produto/8408-motores-a-diesel/argentina/
@@ -7902,6 +7985,7 @@
 /produto/8408-motores-a-diesel/reino-unido/
 /produto/8408-motores-a-diesel/suecia/
 /produto/8408-motores-a-diesel/tailandia/
+/produto/8408-motores-de-pistao-de-ignicao-por-compressao-motore/
 /produto/8409-pecas-de-motores/
 /produto/8409-pecas-de-motores/alemanha/
 /produto/8409-pecas-de-motores/argentina/
@@ -7952,6 +8036,7 @@
 /produto/8411-turbinas-a-gas-e-turborreatores/suica/
 /produto/8411-turbinas-a-gas-e-turborreatores/taiwan-formosa/
 /produto/8411-turbinas-a-gas-e-turborreatores/turquia/
+/produto/8412-outros-motores-e-maquinas-motrizes/
 /produto/8412-outros-motores-hidraulicos-e-pneumaticos/
 /produto/8412-outros-motores-hidraulicos-e-pneumaticos/alemanha/
 /produto/8412-outros-motores-hidraulicos-e-pneumaticos/argentina/
@@ -8050,6 +8135,8 @@
 /produto/8418-geladeiras-freezers-e-equipamentos-de-refrigeracao/italia/
 /produto/8418-geladeiras-freezers-e-equipamentos-de-refrigeracao/mexico/
 /produto/8418-geladeiras-freezers-e-equipamentos-de-refrigeracao/paraguai/
+/produto/8418-refrigeradores-congeladores-freezers-e-outro-mater/
+/produto/8419-aparelhos-e-dispositivos-mesmo-aquecidos-electrica/
 /produto/8419-aparelhos-industriais-de-aquecimento-e-resfriament/
 /produto/8419-aparelhos-industriais-de-aquecimento-e-resfriament/alemanha/
 /produto/8419-aparelhos-industriais-de-aquecimento-e-resfriament/argentina/
@@ -8118,8 +8205,10 @@
 /produto/8422-maquinas-de-embalagem-e-lava-loucas/japao/
 /produto/8422-maquinas-de-embalagem-e-lava-loucas/suecia/
 /produto/8422-maquinas-de-embalagem-e-lava-loucas/suica/
+/produto/8422-maquinas-de-lavar-louca/
 /produto/8423-aparelhos-e-instrumentos-de-pesagem/
 /produto/8423-aparelhos-e-instrumentos-de-pesagem/china/
+/produto/8424-aparelhos-mecanicos-mesmo-manuais-para-projectar/
 /produto/8424-pulverizadores-e-extintores/
 /produto/8424-pulverizadores-e-extintores/africa-do-sul/
 /produto/8424-pulverizadores-e-extintores/alemanha/
@@ -8156,6 +8245,7 @@
 /produto/8427-empilhadeiras/estados-unidos/
 /produto/8427-empilhadeiras/japao/
 /produto/8427-empilhadeiras/suecia/
+/produto/8427-empilhadores/
 /produto/8428-maquinas-de-elevacao-e-movimentacao-de-carga/
 /produto/8428-maquinas-de-elevacao-e-movimentacao-de-carga/alemanha/
 /produto/8428-maquinas-de-elevacao-e-movimentacao-de-carga/argentina/
@@ -8213,6 +8303,7 @@
 /produto/8430-outras-maquinas-e-aparelhos-de-terraplanagem-nivel/finlandia/
 /produto/8430-outras-maquinas-e-aparelhos-de-terraplanagem-nivel/italia/
 /produto/8430-outras-maquinas-e-aparelhos-de-terraplanagem-nivel/suecia/
+/produto/8431-partes-reconheciveis-como-exclusiva-ou-principalme/
 /produto/8431-pecas-de-maquinas-de-construcao-e-elevacao/
 /produto/8431-pecas-de-maquinas-de-construcao-e-elevacao/alemanha/
 /produto/8431-pecas-de-maquinas-de-construcao-e-elevacao/argentina/
@@ -8254,6 +8345,7 @@
 /produto/8433-maquinas-e-aparelhos-para-colheita-ou-debulha-de-p/tailandia/
 /produto/8433-maquinas-e-aparelhos-para-colheita-ou-debulha-de-p/uruguai/
 /produto/8434-maquinas-de-ordenhar-e-maquinas-e-aparelhos-para-a/
+/produto/8434-maquinas-de-ordenhar-e-maquinas-e-aparelhos/
 /produto/8435-prensas-esmagadores-e-maquinas-e-aparelhos-semelha/
 /produto/8436-outras-maquinas-e-aparelhos-para-agricultura-horti/
 /produto/8436-outras-maquinas-e-aparelhos-para-agricultura-horti/alemanha/
@@ -8270,6 +8362,7 @@
 /produto/8436-outras-maquinas-e-aparelhos-para-agricultura-horti/peru/
 /produto/8436-outras-maquinas-e-aparelhos-para-agricultura-horti/suecia/
 /produto/8436-outras-maquinas-e-aparelhos-para-agricultura-horti/venezuela/
+/produto/8437-maquinas-para-limpeza-seleccao-ou-peneiracao-de-gr/
 /produto/8437-maquinas-para-limpeza/
 /produto/8437-maquinas-para-limpeza/china/
 /produto/8437-maquinas-para-limpeza/estados-unidos/
@@ -8310,6 +8403,7 @@
 /produto/8443-impressoras-e-maquinas-de-impressao/tailandia/
 /produto/8443-impressoras-e-maquinas-de-impressao/taiwan-formosa/
 /produto/8443-impressoras-e-maquinas-de-impressao/vietna/
+/produto/8443-maquinas-e-aparelhos-para-impressao-por-meio-de-ca/
 /produto/8444-maquinas-para-extrudar-estirar/
 /produto/8445-maquinas-para-preparacao-de-materias-texteis/
 /produto/8445-maquinas-para-preparacao-de-materias-texteis/alemanha/
@@ -8335,6 +8429,7 @@
 /produto/8452-maquinas-de-costura-exceto-para-costurar-cadernos/china/
 /produto/8452-maquinas-de-costura-exceto-para-costurar-cadernos/vietna/
 /produto/8453-maquinas-e-aparelhos-para-preparar-curtir-ou-traba/
+/produto/8453-maquinas-e-aparelhos-para-preparar/
 /produto/8454-conversores-cadinhos-ou-colheres-de-fundicao/
 /produto/8454-conversores-cadinhos-ou-colheres-de-fundicao/austria/
 /produto/8454-conversores-cadinhos-ou-colheres-de-fundicao/china/
@@ -8346,6 +8441,7 @@
 /produto/8456-maquinas-ferramentas-para-trabalhar-quaisquer-mate/
 /produto/8456-maquinas-ferramentas-para-trabalhar-quaisquer-mate/china/
 /produto/8456-maquinas-ferramentas-para-trabalhar-quaisquer-mate/suica/
+/produto/8457-centros-de-maquinagem-maquinas-de-sistema-monostat/
 /produto/8457-centros-de-maquinagem/
 /produto/8457-centros-de-maquinagem/alemanha/
 /produto/8457-centros-de-maquinagem/canada/
@@ -8402,8 +8498,10 @@
 /produto/8467-ferramentas-eletricas-manuais/paraguai/
 /produto/8467-ferramentas-eletricas-manuais/peru/
 /produto/8467-ferramentas-eletricas-manuais/suecia/
+/produto/8467-ferramentas-pneumaticas-hidraulicas-ou-de-motor-el/
 /produto/8468-maquinas-e-aparelhos-para-soldar-mesmo-de-corte-ex/
 /produto/8468-maquinas-e-aparelhos-para-soldar-mesmo-de-corte-ex/china/
+/produto/8468-maquinas-e-aparelhos-para-soldar-mesmo-de-corte/
 /produto/8470-maquinas-de-calcular-e-maquinas-de-bolso-que-permi/
 /produto/8470-maquinas-de-calcular-e-maquinas-de-bolso-que-permi/china/
 /produto/8471-computadores-e-perifericos/
@@ -8427,6 +8525,7 @@
 /produto/8471-computadores-e-perifericos/vietna/
 /produto/8472-outras-maquinas-e-aparelhos-de-escritorio-por-exem/
 /produto/8472-outras-maquinas-e-aparelhos-de-escritorio-por-exem/china/
+/produto/8473-partes-e-acessorios-reconheciveis-como-exclusiva-o/
 /produto/8473-pecas-de-computadores-e-maquinas-de-escritorio/
 /produto/8473-pecas-de-computadores-e-maquinas-de-escritorio/alemanha/
 /produto/8473-pecas-de-computadores-e-maquinas-de-escritorio/china/
@@ -8451,6 +8550,7 @@
 /produto/8474-maquinas-e-aparelhos-para-seleccionar-peneirar-sep/peru/
 /produto/8475-maquinas-para-montagem-de-lampadas-tubos-ou-valvul/
 /produto/8476-maquinas-automaticas-de-venda-de-produtos/
+/produto/8477-maquinas-e-aparelhos-para-trabalhar-borracha-ou-pl/
 /produto/8477-maquinas-para-plastico-e-borracha/
 /produto/8477-maquinas-para-plastico-e-borracha/alemanha/
 /produto/8477-maquinas-para-plastico-e-borracha/austria/
@@ -8534,6 +8634,7 @@
 /produto/8481-valvulas-e-torneiras/suica/
 /produto/8481-valvulas-e-torneiras/tcheca-republica/
 /produto/8481-valvulas-e-torneiras/trinidad-e-tobago/
+/produto/8482-rolamentos-de-esferas-de-roletes-ou-de-agulhas/
 /produto/8482-rolamentos/
 /produto/8482-rolamentos/alemanha/
 /produto/8482-rolamentos/argentina/
@@ -8587,6 +8688,7 @@
 /produto/8486-maquinas-e-aparelhos-dos-tipos-utilizados-exclusiv/japao/
 /produto/8487-partes-de-maquinas-ou-de-aparelhos/
 /produto/8487-partes-de-maquinas-ou-de-aparelhos/estados-unidos/
+/produto/8501-motores-e-geradores-eletricos-exceto-os-grupos-ele/
 /produto/8501-motores-e-geradores-eletricos/
 /produto/8501-motores-e-geradores-eletricos/africa-do-sul/
 /produto/8501-motores-e-geradores-eletricos/alemanha/
@@ -8685,6 +8787,7 @@
 /produto/8510-aparelhos-ou-maquinas-de-barbear-e-maquinas-de-cor/
 /produto/8510-aparelhos-ou-maquinas-de-barbear-e-maquinas-de-cor/china/
 /produto/8510-aparelhos-ou-maquinas-de-barbear-e-maquinas-de-cor/indonesia/
+/produto/8511-aparelhos-e-dispositivos-eletricos-de-ignicao-ou-d/
 /produto/8511-velas-de-ignicao-e-motores-de-partida/
 /produto/8511-velas-de-ignicao-e-motores-de-partida/alemanha/
 /produto/8511-velas-de-ignicao-e-motores-de-partida/argentina/
@@ -8699,6 +8802,7 @@
 /produto/8511-velas-de-ignicao-e-motores-de-partida/peru/
 /produto/8511-velas-de-ignicao-e-motores-de-partida/tailandia/
 /produto/8511-velas-de-ignicao-e-motores-de-partida/turquia/
+/produto/8512-aparelhos-eletricos-de-iluminacao-ou-de-sinalizaca/
 /produto/8512-farois-e-lanternas-de-veiculos/
 /produto/8512-farois-e-lanternas-de-veiculos/alemanha/
 /produto/8512-farois-e-lanternas-de-veiculos/argentina/
@@ -8738,6 +8842,7 @@
 /produto/8516-aquecedores-e-aparelhos-eletricos-domesticos/indonesia/
 /produto/8516-aquecedores-e-aparelhos-eletricos-domesticos/italia/
 /produto/8516-aquecedores-e-aparelhos-eletricos-domesticos/paraguai/
+/produto/8516-aquecedores-eletricos-de-agua-incluidos-os-de-imer/
 /produto/8517-celulares-e-equipamentos-de-telecomunicacao/
 /produto/8517-celulares-e-equipamentos-de-telecomunicacao/alemanha/
 /produto/8517-celulares-e-equipamentos-de-telecomunicacao/austria/
@@ -8815,6 +8920,7 @@
 /produto/8527-aparelhos-receptores-para-radiotelefonia-radiotele/mexico/
 /produto/8527-aparelhos-receptores-para-radiotelefonia-radiotele/tailandia/
 /produto/8527-aparelhos-receptores-para-radiotelefonia-radiotele/vietna/
+/produto/8527-aparelhos-receptores-para-radiotelefonia/
 /produto/8528-aparelhos-receptores-de-televisao/
 /produto/8528-aparelhos-receptores-de-televisao/china/
 /produto/8528-aparelhos-receptores-de-televisao/equador/
@@ -8902,6 +9008,7 @@
 /produto/8537-paineis-e-quadros-eletricos-de-comando/romenia/
 /produto/8537-paineis-e-quadros-eletricos-de-comando/singapura/
 /produto/8537-paineis-e-quadros-eletricos-de-comando/tailandia/
+/produto/8537-quadros-paineis-consolas-cabinas-armarios-e-outros/
 /produto/8538-partes-reconheciveis-como-exclusiva-ou-principalme/
 /produto/8538-partes-reconheciveis-como-exclusiva-ou-principalme/alemanha/
 /produto/8538-partes-reconheciveis-como-exclusiva-ou-principalme/argentina/
@@ -8943,6 +9050,7 @@
 /produto/8542-chips-circuitos-integrados/tailandia/
 /produto/8542-chips-circuitos-integrados/taiwan-formosa/
 /produto/8542-chips-circuitos-integrados/vietna/
+/produto/8543-maquinas-e-aparelhos-eletricos-com-funcao-propria/
 /produto/8543-maquinas-e-aparelhos-eletricos-diversos/
 /produto/8543-maquinas-e-aparelhos-eletricos-diversos/alemanha/
 /produto/8543-maquinas-e-aparelhos-eletricos-diversos/argentina/
@@ -8996,6 +9104,7 @@
 /produto/8547-pecas-isolantes-inteiramente-de-materias-isolantes/china/
 /produto/8547-pecas-isolantes-inteiramente-de-materias-isolantes/estados-unidos/
 /produto/8548-desperdicios-e-residuos-de-pilhas-de-baterias-de-p/
+/produto/8548-desperdicios-e-residuos-de-pilhas/
 /produto/8549-desperdicios-e-residuos-e-sucata-eletricos-e-eletr/
 /produto/8549-desperdicios-e-residuos-e-sucata-eletricos-e-eletr/belgica/
 /produto/8549-desperdicios-e-residuos-e-sucata-eletricos-e-eletr/japao/
@@ -9173,6 +9282,7 @@
 /produto/8709-veiculos-automoveis-sem-dispositivo-de-elevacao/china/
 /produto/8710-veiculos-e-carros-blindados-de-combate-armados-ou/
 /produto/8710-veiculos-e-carros-blindados-de-combate-armados-ou/italia/
+/produto/8711-motocicletas-e-outros-ciclos-equipados-com-motor-a/
 /produto/8711-motocicletas/
 /produto/8711-motocicletas/argentina/
 /produto/8711-motocicletas/australia/
@@ -9369,6 +9479,7 @@
 /produto/9021-aparelhos-ortopedicos-e-proteses/singapura/
 /produto/9021-aparelhos-ortopedicos-e-proteses/suica/
 /produto/9021-aparelhos-ortopedicos-e-proteses/turquia/
+/produto/9021-artigos-e-aparelhos-ortopedicos/
 /produto/9022-aparelhos-de-raios-x-e-aparelhos-que-utilizem-as-r/
 /produto/9022-aparelhos-de-raios-x-e-aparelhos-que-utilizem-as-r/alemanha/
 /produto/9022-aparelhos-de-raios-x-e-aparelhos-que-utilizem-as-r/china/
@@ -9388,6 +9499,7 @@
 /produto/9025-densimetros-areometros-pesa-liquidos-e-instrumento/china/
 /produto/9025-densimetros-areometros-pesa-liquidos-e-instrumento/estados-unidos/
 /produto/9025-densimetros-areometros-pesa-liquidos-e-instrumento/franca/
+/produto/9026-instrumentos-e-aparelhos-para-medida-ou-controlo-d/
 /produto/9026-medidores-de-vazao-nivel-e-pressao/
 /produto/9026-medidores-de-vazao-nivel-e-pressao/alemanha/
 /produto/9026-medidores-de-vazao-nivel-e-pressao/argentina/
@@ -9421,6 +9533,7 @@
 /produto/9027-instrumentos-de-analise-quimica-e-fisica/suica/
 /produto/9027-instrumentos-de-analise-quimica-e-fisica/tailandia/
 /produto/9027-instrumentos-de-analise-quimica-e-fisica/tcheca-republica/
+/produto/9027-instrumentos-e-aparelhos-para-analises-fisicas-ou/
 /produto/9028-contadores-de-gases-de-liquidos-ou-de-electricidad/
 /produto/9028-contadores-de-gases-de-liquidos-ou-de-electricidad/china/
 /produto/9029-outros-contadores/
@@ -9438,6 +9551,7 @@
 /produto/9030-osciloscopios-analisadores-de-espectro-e-outros-in/japao/
 /produto/9030-osciloscopios-analisadores-de-espectro-e-outros-in/malasia/
 /produto/9030-osciloscopios-analisadores-de-espectro-e-outros-in/suica/
+/produto/9031-instrumentos-aparelhos-e-maquinas-de-medida-ou-con/
 /produto/9031-instrumentos-de-medida-e-controle/
 /produto/9031-instrumentos-de-medida-e-controle/alemanha/
 /produto/9031-instrumentos-de-medida-e-controle/argentina/
@@ -9493,6 +9607,7 @@
 /produto/9107-interruptores-horarios-e-outros-aparelhos-que-perm/
 /produto/9108-mecanismo-de-pequeno-volume-para-relogios-completo/
 /produto/9109-mecanismos-de-relojoaria-completos-e-montados-exce/
+/produto/9109-mecanismos-de-relojoaria-completos-e-montados/
 /produto/9110-mecanismos-de-relojoaria-completos/
 /produto/9111-caixas-de-relogios-das-posicoes-9101-ou-9102-e-sua/
 /produto/9111-caixas-de-relogios-das-posicoes-9101-ou-9102-e-sua/china/
@@ -9556,6 +9671,7 @@
 /produto/9401-assentos-e-cadeiras/reino-unido/
 /produto/9401-assentos-e-cadeiras/tailandia/
 /produto/9401-assentos-e-cadeiras/uruguai/
+/produto/9401-assentos-mesmo-transformaveis-em-camas-e-suas-part/
 /produto/9402-mobiliario-para-medicina-cirurgia-odontologia-ou-v/
 /produto/9402-mobiliario-para-medicina-cirurgia-odontologia-ou-v/china/
 /produto/9403-moveis/
@@ -9578,6 +9694,7 @@
 /produto/9403-moveis/reino-unido/
 /produto/9403-moveis/uruguai/
 /produto/9403-moveis/venezuela/
+/produto/9403-outros-moveis-e-suas-partes/
 /produto/9404-suportes-elasticos-para-camas/
 /produto/9404-suportes-elasticos-para-camas/china/
 /produto/9404-suportes-elasticos-para-camas/uruguai/
@@ -9594,6 +9711,7 @@
 /produto/9503-outros-brinquedos/malasia/
 /produto/9503-outros-brinquedos/mexico/
 /produto/9503-outros-brinquedos/vietna/
+/produto/9504-artigos-para-jogos-de-salao/
 /produto/9504-videogames-e-jogos-de-salao/
 /produto/9504-videogames-e-jogos-de-salao/camboja/
 /produto/9504-videogames-e-jogos-de-salao/china/
@@ -9607,6 +9725,7 @@
 /produto/9506-artigos-e-equipamentos-para-cultura-fisica-ginasti/vietna/
 /produto/9507-canas-de-pesca-anzois-e-outros-artigos-para-a-pesc/
 /produto/9507-canas-de-pesca-anzois-e-outros-artigos-para-a-pesc/china/
+/produto/9508-carrosseis-baloicos-instalacoes-de-tiro-ao-alvo-e/
 /produto/9508-carrosseis-baloicos/
 /produto/9508-carrosseis-baloicos/china/
 /produto/9508-carrosseis-baloicos/paises-baixos-holanda/
@@ -9628,6 +9747,7 @@
 /produto/9609-lapis-minas-pasteis-carvoes/estados-unidos/
 /produto/9610-lousas-e-quadros-para-escrever-ou-desenhar-mesmo-e/
 /produto/9611-carimbos-incluindo-os-datadores-e-numeradores-sine/
+/produto/9611-carimbos-incluindo-os-datadores-e-numeradores/
 /produto/9612-fitas-impressoras-para-maquinas-de-escrever-e-fita/
 /produto/9613-isqueiros-e-outros-acendedores-mesmo-mecanicos-ou/
 /produto/9614-cachimbos-piteiras-boquilhas-para-charutos-ou-ciga/
