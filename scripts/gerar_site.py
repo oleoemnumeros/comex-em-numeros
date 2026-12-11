@@ -1265,7 +1265,7 @@ def citar_html(B, caminho, titulo) -> str:
             f'<button type="button" class="btn" id="copy-citar">Copiar fonte</button> <span class="small" id="copy-citar-msg" aria-live="polite"></span></div>')
 
 
-def pagina(B, caminho, titulo, descricao, corpo, ativo="", jsonld=None, migalhas=None, imagem=None, continuar=None) -> str:
+def pagina(B, caminho, titulo, descricao, corpo, ativo="", jsonld=None, migalhas=None, imagem=None, continuar=None, indexar=True) -> str:
     url = BASE + caminho
     corpo = com_atalhos(corpo, caminho, PREF_ATALHOS, ATALHOS)
     # o Google corta títulos acima de ~60 caracteres: tira a marca da <title> quando passa disso
@@ -1290,7 +1290,7 @@ def pagina(B, caminho, titulo, descricao, corpo, ativo="", jsonld=None, migalhas
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(titulo_tag)}</title>
-<meta name="description" content="{esc(descricao)}">
+<meta name="description" content="{esc(descricao)}">{"" if indexar else '<meta name="robots" content="noindex, follow">'}
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Comex em Números">
@@ -1901,7 +1901,7 @@ def pg_ncm(B, n: dict) -> str:
         cont.append((ESTE, prod["url"], f"SH4 {cod[:4]}: {corta(prod['curto'], 40)}", "A posição completa: destinos, portos e série desde 2015"))
     cont += [SETOR_EXTERNO, CAMBIO]
     mig = [("/ncm/", "NCM")] + ([(prod["url"], f"SH4 {cod[:4]}")] if prod else []) + [(None, fmt)]
-    return pagina(B, url, t, desc, c, "/ncm/", ld, migalhas=mig, continuar=cont)
+    return pagina(B, url, t, desc, c, "/ncm/", ld, migalhas=mig, continuar=cont, indexar=False)
 
 
 def pg_ncm_indice(B) -> str:
@@ -2394,7 +2394,7 @@ def pg_par(B, cod: str, pais: str) -> str:
         cont.append((ESTE, url_pais, f"Comércio {de_p}", "Produtos e série mensal desde 2015"))
     cont += [SETOR_EXTERNO, CAMBIO]
     return pagina(B, url, t, desc, c, "/produtos/", ld,
-                  migalhas=[("/produtos/", "Produtos"), (p["url"], corta(nome, 30)), (None, pais)], continuar=cont)
+                  migalhas=[("/produtos/", "Produtos"), (p["url"], corta(nome, 30)), (None, pais)], continuar=cont, indexar=False)
 
 
 def titulo_mes(B) -> str:
@@ -3087,12 +3087,16 @@ def main() -> None:
             novo = B.url_prod(cod) if cod in B.prod else ""
             if novo and novo != velho and not (SAIDA / velho.strip("/") / "index.html").exists():
                 escreve(velho, redirect(novo))
+    # Fora do Google desde 11/12/2026 (noindex, follow e fora do sitemap; as páginas continuam no site): NCM de 8 dígitos e
+    # produto × país. Eram ~6.700 páginas do mesmo molde, com muita impressão e quase nenhum clique, e o site caiu na
+    # atualização de spam do Google de 8-9/12/2026 ("conteúdo em escala"). O índice fica com produto, país, estado, porto,
+    # município, resumos e páginas gerais.
     if B.ncm_com_pagina():
         escreve("/ncm/", pg_ncm_indice(B), urls)
         for r in B.ncm_com_pagina():
-            escreve(r["url"], pg_ncm(B, r), urls)
+            escreve(r["url"], pg_ncm(B, r))
     for (cod, pais) in B.par_url:
-        escreve(B.par_url[(cod, pais)], pg_par(B, cod, pais), urls)
+        escreve(B.par_url[(cod, pais)], pg_par(B, cod, pais))
     for it in B.uf.values():
         escreve(it["url"], pg_lugar(B, "estado", it), urls)
     if B.porto:
