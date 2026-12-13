@@ -1474,7 +1474,7 @@ def pg_inicio(B) -> str:
                       f"importações de {us(I)}{var_par(I, I0)} e saldo de {us(s)}. Por produto, país e estado.")
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "Comex em Números", "url": BASE + "/",
           "inLanguage": "pt-BR", "description": "Exportações e importações do Brasil por produto, país e estado."}
-    return pagina(B, "/", f"Balança comercial do Brasil em {mes_nome(B.ref)} | Comex em Números", desc, c, "/", ld)
+    return pagina(B, "/", f"Dados de exportação e importação do Brasil: balança comercial de {mes_nome(B.ref)} | Comex em Números", desc, c, "/", ld)
 
 
 def tabela_volume(B, rows) -> str:
@@ -1628,6 +1628,8 @@ def pg_lista(B, tipo: str) -> str:
     return pagina(B, caminho, t, desc, c, caminho, migalhas=[(None, tit)])
 
 
+TITULO_NCM = {"0402"}   # produtos com "NCM" no título
+
 def pg_produto(B, p: dict) -> str:
     e, i = p.get("export") or {}, p.get("import") or {}
     E, E0, I, I0 = e.get("fob", 0), e.get("fob_ant", 0), i.get("fob", 0), i.get("fob_ant", 0)
@@ -1713,7 +1715,8 @@ def pg_produto(B, p: dict) -> str:
     fl_t = "Exportação" if E >= I else "Importação"
     t = f"{fl_t} de {nome_d} do Brasil em {ano}: quanto e {'para onde' if E >= I else 'de onde'}"
     if len(t) > 72:
-        t = f"{fl_t} de {corta(nome_d, 40)} em {ano} (SH4 {cod})"
+        # quem busca este código escreve "NCM 0402" (pedido de 13/12/2026); o código de 4 dígitos é a posição SH4
+        t = f"{fl_t} de {corta(nome_d, 40)} em {ano} " + (f"(NCM {cod}, SH4)" if cod in TITULO_NCM else f"(SH4 {cod})")
     if not E and not I:
         desc = (f"{cap(nome_d)}: sem comércio em {mes_curto(B.ref)}. Um ano antes, "
                 + junta(f"exportações de {us(E0)}" if E0 else "", f"importações de {us(I0)}" if I0 else "") + ". Série mensal desde 2015.")
