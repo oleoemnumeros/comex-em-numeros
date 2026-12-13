@@ -2723,7 +2723,7 @@ def pgs_resumos(B, urls) -> list[dict]:
                   f'<h2><a href="/resumo/{u["mes"]}/">{esc(u["titulo"])}</a></h2><p>{esc(cap(frase(u)))}</p>{img}'
                   f'<p><a href="/resumo/{u["mes"]}/">Ler o resumo completo →</a></p></div>')
         anos = {}
-        for x in snaps[1:]:
+        for x in snaps:   # inclui o mais recente, que também aparece em destaque no topo
             anos.setdefault(x["mes"][:4], []).append(x)
         linhas = "".join(
             f'<tr><td><a href="/resumo/{x["mes"]}/">{MES_CURTO[int(x["mes"][5:]) - 1]}/{x["mes"][2:4]}</a></td><td class="r">{nf(B.tot("export", x["mes"]) / 1e9, 2)}</td>'
@@ -2900,15 +2900,15 @@ def pg_sobre(B) -> str:
 <tr><td>Países parceiros</td><td class="r">{nf(len(B.pais), 0)}</td></tr><tr><td>Estados</td><td class="r">{len(B.uf)}</td></tr></tbody></table></div>
 <div class="card"><h2>Fonte e método</h2><ul class="plain"><li>Fonte: API do Comex Stat, Secex/MDIC. Valores em US$ FOB.</li><li>Atualização automática no início de cada mês, quando o MDIC publica o mês anterior.</li><li>Variações sempre contra o mesmo mês do ano anterior.</li><li>Produtos na classificação SH4 (posição do Sistema Harmonizado). Os nomes curtos são nossos; o nome oficial aparece em cada página.</li><li>Estado: UF de origem do produto exportado e de destino do importado.</li><li>Porto: unidade da Receita Federal onde a carga foi despachada (porto, aeroporto ou posto de fronteira). Nem sempre é o local físico de embarque. Só ganham página os locais com pelo menos US$ 10 milhões de movimento nos últimos 12 meses.</li><li>Produto e país: página para cada combinação com pelo menos US$ 10 milhões em 12 meses, na exportação ou na importação. Mês a mês a partir de outubro de 2025 (a janela cresce a cada atualização) e totais anuais desde 2015.</li><li>Município: domicílio fiscal da empresa que exportou ou importou (não necessariamente onde a mercadoria foi produzida). Página para os municípios com pelo menos US$ 10 milhões em 12 meses.</li><li>Toda página com série tem o botão "Baixar dados (CSV)", com separador ponto e vírgula, que abre direto no Excel.</li></ul></div></div>
 <div class="card"><h2>Citado por</h2><p class="small">Veículos e empresas que já usaram os números do Comex em Números:</p><ul class="plain">
+<li><a href="https://www.dw.com/de/russland-exportiert-wieder-mehr-diesel-ein-echter-boom/a-80191175" rel="noopener">DW (Deutsche Welle)</a>, Alemanha, exportações de diesel da Rússia</li>
 <li><strong>UkrAgroConsult</strong> (Ucrânia), consultoria de mercado agrícola</li>
-<li><a href="https://syntexamerica.com/pt/blog/import-pp-raffia-brazil-landed-cost-2027" rel="noopener">Syntex America</a>, custo de importação de PP ráfia da China</li>
-<li><a href="https://comexdobrasil.com/tarifa-sobre-avioes-poe-embraer-em-alerta-e-expoe-peso-do-mercado-americano-em-suas-vendas/" rel="noopener">Comex do Brasil</a>, tarifa dos EUA sobre aviões e a Embraer</li>
-<li><a href="https://economicnewsbrasil.com.br/2026/11/25/novas-tarifas-dos-eua-impactos-brasil/" rel="noopener">Economic News Brasil</a>, novas tarifas dos EUA e as exportações de aeronaves</li>
-<li><a href="https://visaoagro.com.br/exportacoes-brasileiras-de-acucar-recuam-27-e-receita-cai-para-us-857-bilhoes-em-2026/" rel="noopener">Visão Agro</a>, exportações de açúcar em 2026</li>
-<li><a href="https://acreagora.com/2026/11/24/carne-bovina-congelada-responde-por-651-das-exportacoes-do-acre-em-outubro/" rel="noopener">Acre Agora</a>, carne bovina nas exportações do Acre</li>
-<li><a href="https://maisagro.syngenta.com.br/mercado-e-safra/exportacoes-de-mossoro-somam-us-263-milhoes-em-outubro-com-lideranca-das-frutas/" rel="noopener">MaisAgro</a> (Syngenta), exportações de Mossoró e as frutas</li>
+<li><a href="https://www.ltmg.com/pt-BR/knowledge-center/empilhadeiras-chinesas-no-brasil" rel="noopener">LTMG Group</a>, importação de empilhadeiras da China</li>
 <li><a href="https://agron.com.br/milho-brasileiro-mexico-exportacoes/" rel="noopener">Agron</a>, exportações de milho do Brasil para o México</li>
+<li><a href="https://maisagro.syngenta.com.br/mercado-e-safra/exportacoes-de-mossoro-somam-us-263-milhoes-em-outubro-com-lideranca-das-frutas/" rel="noopener">MaisAgro</a> (Syngenta), exportações de Mossoró e as frutas</li>
+<li><a href="https://abrafrutas.org/2026/12/exportacoes-de-mossoro-somam-us-263-milhoes-em-outubro-e-tres-frutas-respondem-por-937/" rel="noopener">ABRAFRUTAS</a>, exportações de frutas de Mossoró</li>
 <li><a href="https://www.investfrutal.com.br/economia.html" rel="noopener">Invest Frutal</a>, indicadores econômicos de Frutal</li>
+<li><a href="https://www.br104.com.br/alagoas/economia/pernambuco-ultrapassa-alagoas-exportacoes-acucar-novembro-2026/" rel="noopener">BR104</a>, exportações de açúcar de Pernambuco e Alagoas</li>
+<li><a href="https://visaoagro.com.br/exportacoes-brasileiras-de-acucar-recuam-27-e-receita-cai-para-us-857-bilhoes-em-2026/" rel="noopener">Visão Agro</a>, exportações de açúcar em 2026</li>
 </ul><p class="small">Para citar, cada página traz a fonte pronta para copiar, com o link.</p></div>"""
     return pagina(B, "/sobre/", "Como funciona | Comex em Números",
                   "Como o Comex em Números transforma os dados oficiais do Comex Stat (Secex/MDIC) em páginas por produto, país, estado e porto.",
