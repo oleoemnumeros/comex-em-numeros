@@ -1,0 +1,3 @@
+# Apoiadores que pediram para ter o nome na página /apoiadores/ do Comex em Números.
+# Um nome por linha, do jeito que a pessoa pediu. Linhas que começam com # não aparecem.
+# Só incluir quem autorizou (LGPD); para tirar alguém, apague a linha.
