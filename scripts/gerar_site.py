@@ -104,7 +104,7 @@ def familia_html(atual: str = "Comex em Números") -> str:
             itens.append(f'<li>{miolo} <em>você está aqui</em></li>')
         else:
             itens.append(f'<li><a href="{url}">{miolo}</a></li>')
-    return ('<div class="familia"><p><b>Família em Números</b> · portais independentes que organizam dados públicos do Brasil · <a href="https://x.com/familianumeros" rel="noopener" target="_blank">Siga no X</a> · <a href="https://www.instagram.com/familiaemnumeros/" rel="noopener" target="_blank">Siga no Instagram</a> · <a href="https://www.linkedin.com/company/familiaemnumeros/" rel="noopener" target="_blank">Siga no LinkedIn</a></p>'
+    return ('<div class="familia"><p><b>Família em Números</b> · portais independentes que organizam dados públicos do Brasil · <a href="https://x.com/familianumeros" rel="noopener" target="_blank">Siga no X</a> · <a href="https://www.instagram.com/familiaemnumeros/" rel="noopener" target="_blank">Siga no Instagram</a> · <a href="https://www.linkedin.com/company/familiaemnumeros/" rel="noopener" target="_blank">Siga no LinkedIn</a> · <a href="https://apoia.se/familiaemnumeros" rel="noopener" target="_blank" data-goatcounter-click="apoio/rodape-comex"><b>Apoie a Família em Números</b></a></p>'
             f'<ul>{"".join(itens)}</ul></div>')
 
 
@@ -1251,7 +1251,7 @@ ATALHOS = [("Últimos 13 meses", "13 meses"), ("Preço médio", "Preço"), ("Par
 PREF_ATALHOS = ("/produto/", "/ncm/", "/municipio/", "/pais/", "/estado/", "/porto/")
 
 
-SEM_CITAR = ("/sobre/", "/contato/", "/privacidade/", "/sugestoes/", "/planilhas/", "/embed/")
+SEM_CITAR = ("/sobre/", "/contato/", "/privacidade/", "/sugestoes/", "/planilhas/", "/embed/", "/apoiadores/")
 
 
 def citar_html(B, caminho, titulo) -> str:
@@ -1329,7 +1329,7 @@ def pagina(B, caminho, titulo, descricao, corpo, ativo="", jsonld=None, migalhas
 <footer><div>
 <span><strong>Comex em Números</strong> · versão beta</span>
 <span>Fonte: Comex Stat, Secex/MDIC. Valores em US$ FOB. Variações sempre contra o mesmo mês do ano anterior ({mes_nome(B.ant)}). Por estado, vale a UF de origem do produto exportado ou de destino do importado.</span>
-<span><a href="/resumo/">Resumos mensais</a> · <a href="/planilhas/">Planilhas grátis</a> · <a href="/produtos/">Todos os produtos</a> · <a href="/paises/">Países</a> · <a href="/estados/">Estados</a> · <a href="/municipios/">Municípios</a> · <a href="/portos/">Portos</a> · <a href="/sobre/">Como funciona</a> · <a href="/sugestoes/">Sugestões e críticas</a> · <a href="/contato/">Contato</a> · <a href="/privacidade/">Privacidade</a></span>
+<span><a href="/resumo/">Resumos mensais</a> · <a href="/planilhas/">Planilhas grátis</a> · <a href="/produtos/">Todos os produtos</a> · <a href="/paises/">Países</a> · <a href="/estados/">Estados</a> · <a href="/municipios/">Municípios</a> · <a href="/portos/">Portos</a> · <a href="/sobre/">Como funciona</a> · <a href="/sugestoes/">Sugestões e críticas</a> · <a href="/apoiadores/">Apoiadores</a> · <a href="/contato/">Contato</a> · <a href="/privacidade/">Privacidade</a></span>
 </div>{familia_html()}</footer>
 <script src="/assets/app.js?v={v}" defer></script>
 <script src="/assets/familia.js?v={v}" defer></script>
@@ -1365,6 +1365,40 @@ def resumo_fluxo(B, fl: str) -> str:
         txt += (f' No sentido contrário, {"caiu" if dif >= 0 else "subiu"} '
                 f'<a href="{B.url_prod(contra["codigo"])}">{esc(minusc(corta(contra["curto"], 60)))}</a> ({"+" if c >= 0 else ""}{us(c)}).')
     return txt
+
+
+# ---------------------------------------------------------------- apoio
+APOIO_URL = "https://apoia.se/familiaemnumeros"
+APOIADORES_ARQ = RAIZ / "data" / "apoiadores.txt"
+
+
+def apoio_html(local: str) -> str:
+    """Chamada para a campanha de apoio. `local` vai para o GoatCounter (apoio/comex-<local>) para medir onde converte."""
+    return (f'<div class="card apoio"><p><strong>O Comex em Números é gratuito e usado por jornalistas e pesquisadores.</strong> '
+            f'Apoie a partir de R$ 10/mês e ajude a manter os portais no ar.</p>'
+            f'<p><a class="btn" href="{APOIO_URL}" rel="noopener" target="_blank" data-goatcounter-click="apoio/comex-{local}" '
+            f'data-goatcounter-title="Apoiar ({local})">Apoiar</a> <a class="small" href="/apoiadores/">Quem apoia</a></p></div>')
+
+
+def apoiadores() -> list[str]:
+    """Nomes de data/apoiadores.txt, um por linha (linhas com # são comentário). Só entra quem pediu para aparecer."""
+    if not APOIADORES_ARQ.exists():
+        return []
+    return [l.strip() for l in APOIADORES_ARQ.read_text("utf-8").splitlines() if l.strip() and not l.strip().startswith("#")]
+
+
+def pg_apoiadores(B) -> str:
+    nomes = apoiadores()
+    lista = (f'<ul class="plain apoiadores">{"".join(f"<li>{esc(n)}</li>" for n in nomes)}</ul>' if nomes else
+             '<p>Ainda não há nomes nesta lista. Seja o primeiro a apoiar.</p>')
+    c = f"""<div class="card"><span class="eyebrow">Apoio</span><h1>Quem apoia a Família em Números</h1>
+<p class="lede">O Comex em Números e os outros portais da Família em Números são gratuitos, sem cadastro e sem paywall. O apoio mensal de leitores ajuda a pagar a manutenção e a manter os portais no ar.</p>
+<p><a class="btn" href="{APOIO_URL}" rel="noopener" target="_blank" data-goatcounter-click="apoio/comex-apoiadores" data-goatcounter-title="Apoiar (apoiadores)">Apoiar a partir de R$ 10/mês</a></p></div>
+<div class="card"><h2>Apoiadores</h2>{lista}
+<p class="small">Só aparece aqui quem pediu. Se você apoia e quer o seu nome nesta lista, responda o e-mail de boas-vindas da campanha ou escreva pelo <a href="/contato/">contato</a>. Para tirar o nome, é só pedir do mesmo jeito.</p></div>"""
+    return pagina(B, "/apoiadores/", "Apoiadores | Comex em Números",
+                  "Quem apoia a Família em Números, portais gratuitos de dados públicos do Brasil. Apoie a partir de R$ 10 por mês.",
+                  c, "/apoiadores/", migalhas=[(None, "Apoiadores")])
 
 
 # ---------------------------------------------------------------- páginas
@@ -1411,6 +1445,7 @@ def pg_planilhas(B) -> str:
     c = f"""<div class="card"><span class="eyebrow">Planilhas · grátis</span><h1>Planilhas mensais do comércio exterior do Brasil</h1>
 <p class="lede">Os dados oficiais do Comex Stat organizados em um arquivo de Excel por mês: produtos, países, estados, municípios e portos, com a comparação com o mesmo mês do ano anterior. Grátis, sem cadastro.</p>
 <p>{link_planilha(ym0, arq0, f"Baixar a edição de {mes_nome(ym0)}", "btn")}</p></div>
+{apoio_html("planilhas")}
 <div class="two"><div class="card"><h2>O que tem em cada planilha</h2><ul class="plain">{"".join(f"<li><strong>{esc(a)}</strong>: {esc(b)}.</li>" for a, b in abas)}</ul>
 <p class="small">Variações, saldos, fatias e preços médios são fórmulas, e todas as abas têm filtro: dá para ordenar e reaproveitar à vontade.
 Os valores estão em dólares FOB (sem frete e seguro).</p></div>
@@ -1461,6 +1496,7 @@ def pg_inicio(B) -> str:
 <tr><td><strong>Saldo</strong></td><td class="r"><strong>{nf((acE["fob"] - acI["fob"]) / 1e9, 2)}</strong></td><td class="r">{ac_chip}</td></tr></tbody></table></div></div>
 {serie_brasil}
 {chamada_planilha(B)}
+{apoio_html("inicio")}
 <div class="two"><div class="card"><div class="row-head"><h2>O que mais puxou as exportações</h2><a class="small" href="/exportacao/">Ver todos →</a></div><p class="small">Maiores aumentos em US$ contra {mes_nome(B.ant)}.</p>{tabela(B, altas(ps, 2e7)[:5], "produto", E, "dif")}</div>
 <div class="card"><h2>Exportações por setor</h2>{hbars([r for r in B.d["setores"]["export"] if r["fob"] > 0], "var(--exp)")}</div></div>
 <div class="two"><div class="card"><div class="row-head"><h2>Principais destinos</h2><a class="small" href="/paises/">Todos os países →</a></div>{tabela(B, B.lista("paises", "export")[:6], "pais", E)}</div>
@@ -2709,6 +2745,7 @@ def pgs_resumos(B, urls) -> list[dict]:
                 shutil.copy(ig, SAIDA / "resumo" / sn["mes"] / "card-instagram.png")
             img = f"{BASE}{cam}card.png"
         corpo = sn["corpo"] if img else sem_imagem(sn["corpo"]).replace('<img src="card.png"', '<img hidden src="card.png"')
+        corpo += apoio_html("resumo-mes")
         ld = {"@context": "https://schema.org", "@type": "Article", "headline": sn["titulo"], "inLanguage": "pt-BR",
               "datePublished": sn["gerado_em"], "author": {"@type": "Organization", "name": "Comex em Números", "url": BASE + "/"},
               "image": img or BASE + "/assets/og.png", "mainEntityOfPage": BASE + cam}
@@ -2716,7 +2753,7 @@ def pgs_resumos(B, urls) -> list[dict]:
                             migalhas=[("/resumo/", "Resumos mensais"), (None, mes_nome(sn["mes"]))], imagem=img), urls)
     corpo = (f'<div class="card"><span class="eyebrow">Resumos mensais</span><h1>A balança comercial mês a mês</h1>'
              f'<p class="lede">Todo mês, quando o MDIC publica os dados, sai aqui um resumo com o que subiu, o que caiu e os principais destinos. '
-             f'Também dá para seguir pelo <a href="/feed.xml">feed RSS</a>.</p></div>')
+             f'Também dá para seguir pelo <a href="/feed.xml">feed RSS</a>.</p></div>') + apoio_html("resumos")
     if snaps:
         frase = lambda x: x["descricao"].split(". O que")[0].replace(f"Resumo da balança comercial de {mes_nome(x['mes'])}: ", "").rstrip(".") + "."
         u = snaps[0]
@@ -3056,6 +3093,7 @@ def main() -> None:
     escreve("/sugestoes/", pg_sugestoes(B), urls)
     escreve("/contato/", pg_contato(B), urls)
     escreve("/privacidade/", pg_privacidade(B), urls)
+    escreve("/apoiadores/", pg_apoiadores(B), urls)
     escreve("/embed/balanca-mensal/", pg_embed(B))
     salva_resumo(B)
     snaps = pgs_resumos(B, urls)

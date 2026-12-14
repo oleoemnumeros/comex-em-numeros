@@ -216,3 +216,7 @@ footer .familia p a{color:var(--ink);text-decoration:underline;text-underline-of
 h2[id],section[id]{scroll-margin-top:96px}
 .citar-txt{font-size:.85rem;background:var(--chip);padding:10px;border-radius:6px;margin:8px 0;user-select:all;overflow-wrap:anywhere}
 button.btn.sec{background:transparent;color:var(--exp)}
+.card.apoio{border-left:4px solid var(--up);gap:8px}
+.card.apoio p{margin:0}
+.card.apoio .btn{margin-right:10px}
+.apoiadores{columns:2 14em;column-gap:2em}
