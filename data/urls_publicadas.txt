@@ -1,4 +1,5 @@
 /
+/apoiadores/
 /contato/
 /estado/acre/
 /estado/alagoas/
