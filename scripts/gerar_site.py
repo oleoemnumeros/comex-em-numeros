@@ -2942,13 +2942,14 @@ def pg_sobre(B) -> str:
 <div class="card"><h2>Citado por</h2><p class="small">Veículos e empresas que já usaram os números do Comex em Números:</p><ul class="plain">
 <li><a href="https://www.dw.com/de/russland-exportiert-wieder-mehr-diesel-ein-echter-boom/a-80191175" rel="noopener">DW (Deutsche Welle)</a>, Alemanha, exportações de diesel da Rússia</li>
 <li><strong>UkrAgroConsult</strong> (Ucrânia), consultoria de mercado agrícola</li>
+<li><strong>Trade War</strong></li>
 <li><a href="https://www.ltmg.com/pt-BR/knowledge-center/empilhadeiras-chinesas-no-brasil" rel="noopener">LTMG Group</a>, importação de empilhadeiras da China</li>
+<li><strong>SuperAva</strong></li>
 <li><a href="https://agron.com.br/milho-brasileiro-mexico-exportacoes/" rel="noopener">Agron</a>, exportações de milho do Brasil para o México</li>
 <li><a href="https://maisagro.syngenta.com.br/mercado-e-safra/exportacoes-de-mossoro-somam-us-263-milhoes-em-outubro-com-lideranca-das-frutas/" rel="noopener">MaisAgro</a> (Syngenta), exportações de Mossoró e as frutas</li>
 <li><a href="https://abrafrutas.org/2026/12/exportacoes-de-mossoro-somam-us-263-milhoes-em-outubro-e-tres-frutas-respondem-por-937/" rel="noopener">ABRAFRUTAS</a>, exportações de frutas de Mossoró</li>
-<li><a href="https://www.investfrutal.com.br/economia.html" rel="noopener">Invest Frutal</a>, indicadores econômicos de Frutal</li>
+<li><strong>Mato Grosso Econômico</strong></li>
 <li><a href="https://www.br104.com.br/alagoas/economia/pernambuco-ultrapassa-alagoas-exportacoes-acucar-novembro-2026/" rel="noopener">BR104</a>, exportações de açúcar de Pernambuco e Alagoas</li>
-<li><a href="https://visaoagro.com.br/exportacoes-brasileiras-de-acucar-recuam-27-e-receita-cai-para-us-857-bilhoes-em-2026/" rel="noopener">Visão Agro</a>, exportações de açúcar em 2026</li>
 </ul><p class="small">Para citar, cada página traz a fonte pronta para copiar, com o link.</p></div>"""
     return pagina(B, "/sobre/", "Como funciona | Comex em Números",
                   "Como o Comex em Números transforma os dados oficiais do Comex Stat (Secex/MDIC) em páginas por produto, país, estado e porto.",
