@@ -104,7 +104,7 @@ def familia_html(atual: str = "Comex em Números") -> str:
             itens.append(f'<li>{miolo} <em>você está aqui</em></li>')
         else:
             itens.append(f'<li><a href="{url}">{miolo}</a></li>')
-    return ('<div class="familia"><p><b>Família em Números</b> · portais independentes que organizam dados públicos do Brasil · <a href="https://x.com/familianumeros" rel="noopener" target="_blank">Siga no X</a> · <a href="https://www.instagram.com/familiaemnumeros/" rel="noopener" target="_blank">Siga no Instagram</a> · <a href="https://www.linkedin.com/company/familiaemnumeros/" rel="noopener" target="_blank">Siga no LinkedIn</a> · <a href="https://apoia.se/familiaemnumeros" rel="noopener" target="_blank" data-goatcounter-click="apoio/rodape-comex"><b>Apoie a Família em Números</b></a></p>'
+    return ('<div class="familia"><p><b>Família em Números</b> · portais independentes que organizam dados públicos do Brasil · <a href="https://x.com/familianumeros" rel="noopener" target="_blank">Siga no X</a> · Instagram: <a href="https://www.instagram.com/familiaemnumeros/" rel="noopener" target="_blank"><b>@familiaemnumeros</b></a> · <a href="https://www.linkedin.com/company/familiaemnumeros/" rel="noopener" target="_blank">Siga no LinkedIn</a> · <a href="https://apoia.se/familiaemnumeros" rel="noopener" target="_blank" data-goatcounter-click="apoio/rodape-comex"><b>Apoie a Família em Números</b></a></p>'
             f'<ul>{"".join(itens)}</ul></div>')
 
 
@@ -2944,7 +2944,7 @@ def pg_sobre(B) -> str:
 <li><strong>UkrAgroConsult</strong> (Ucrânia), consultoria de mercado agrícola</li>
 <li><strong>Trade War</strong></li>
 <li><a href="https://www.ltmg.com/pt-BR/knowledge-center/empilhadeiras-chinesas-no-brasil" rel="noopener">LTMG Group</a>, importação de empilhadeiras da China</li>
-<li><strong>SuperAva</strong></li>
+<li><a href="https://younik.com.br/os-3-paises-que-mais-compraram-do-brasil-em-2026-veja-o-ranking/" rel="noopener">Younik</a>, países que mais compraram do Brasil em 2026</li>
 <li><a href="https://agron.com.br/milho-brasileiro-mexico-exportacoes/" rel="noopener">Agron</a>, exportações de milho do Brasil para o México</li>
 <li><a href="https://maisagro.syngenta.com.br/mercado-e-safra/exportacoes-de-mossoro-somam-us-263-milhoes-em-outubro-com-lideranca-das-frutas/" rel="noopener">MaisAgro</a> (Syngenta), exportações de Mossoró e as frutas</li>
 <li><a href="https://abrafrutas.org/2026/12/exportacoes-de-mossoro-somam-us-263-milhoes-em-outubro-e-tres-frutas-respondem-por-937/" rel="noopener">ABRAFRUTAS</a>, exportações de frutas de Mossoró</li>
